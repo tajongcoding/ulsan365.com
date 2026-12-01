@@ -84,7 +84,7 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
       ) : (
         <>
           <section className="mb-10">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {featuredPosts.map((post) => { 
                 const { heroImage, fallbackImage, badgeClass, overlayClass } = post;
                 const preservePoster = post.slug === '2026-09-history-exam-80-cancelled-seats' || post.slug === '2026-09-lotte-youth-entrepreneur-award';
@@ -99,7 +99,7 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                   <Link
                     key={post.slug}
                     href={`/blog/${post.slug}`}
-                    className="group bg-white rounded-2xl border-[2px] border-[#0F1A2B] overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-[#C9A857] transition-all duration-300 flex flex-col aspect-square relative"
+                    className="group bg-white rounded-2xl border-[2px] border-[#0F1A2B] overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-[#C9A857] transition-all duration-300 flex flex-col aspect-video relative"
                   >
                     <div className="absolute inset-0 z-0">
                       <SafeImage
@@ -185,8 +185,8 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                           href={`/blog/${post.slug}`}
                           className="group overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm hover:-translate-y-0.5 hover:border-[#C9A857] hover:shadow-md transition-all"
                         >
-                          <div className="flex flex-col sm:flex-row">
-                            <div className="relative h-[88px] sm:h-[92px] sm:w-[128px] sm:min-w-[128px] overflow-hidden bg-slate-100">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 items-stretch">
+                            <div className="relative aspect-video w-full h-full overflow-hidden bg-slate-100">
                               <SafeImage
                                 src={heroImage}
                                 fallbackSrc={fallbackImage}
