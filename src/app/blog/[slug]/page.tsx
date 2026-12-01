@@ -331,7 +331,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
   const contentWidthClass = 'mx-auto w-full';
 
   return (
-    <main className="max-w-6xl mx-auto px-4 sm:px-5 md:px-6 py-7 md:py-9">
+    <main className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-8 py-7 md:py-9">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       
@@ -402,7 +402,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
             <section
               key={section.key}
               className={`rounded-2xl border border-slate-200 bg-white p-4 md:p-5 shadow-sm ${
-                section.image ? 'md:grid md:grid-cols-[minmax(300px,0.5fr)_1fr] md:items-start md:gap-6' : ''
+                section.image ? 'md:grid md:grid-cols-[minmax(420px,0.9fr)_1fr] lg:grid-cols-[minmax(480px,1fr)_1.15fr] md:items-start md:gap-8' : ''
               }`}
             >
               {section.image && (
