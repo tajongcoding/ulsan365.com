@@ -42,7 +42,7 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
       return matchesCategory && matchesSearch; }); }, [allPosts, categoryFilter, searchTerm]);
 
   const visualPosts = useMemo(() => getPostVisualsForList(posts), [posts]);
-  const featuredPosts = visualPosts.slice(0, 8);
+  const featuredPosts = visualPosts.slice(0, 4);
   const listPosts = visualPosts;
   const itemsPerPage = 10;
   const pageWindowSize = 10;
@@ -64,8 +64,8 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
   const listTitle = showAllList ? '카테고리 전체보기' : '목록 리스트';
   const displayTitle = categoryFilter ? getCategoryLabel(categoryFilter) : '울산 생활정보 모음';
   const displaySubtitle = categoryFilter
-    ? `${getCategoryLabel(categoryFilter)} 대표 글 8개와 전체 목록을 페이지별로 확인하세요.`
-    : '울산광역시의 유용한 생활·복지·행사 정보를 대표 글 8개와 전체 목록으로 정리했습니다.';
+    ? `${getCategoryLabel(categoryFilter)} 대표 글 4개와 전체 목록을 페이지별로 확인하세요.`
+    : '울산광역시의 유용한 생활·복지·행사 정보를 대표 글 4개와 전체 목록으로 정리했습니다.';
 
   return (
     <div className="flex flex-col">
