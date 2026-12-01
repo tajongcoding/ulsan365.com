@@ -40,7 +40,7 @@ if (category === '명소') return ['관광·', '명소'];
   return [label.slice(0, 2), label.slice(2, 4) || label.slice(0, 2)];
 }
 
-export default function Home() { const allPosts = getAllPosts(); const homePosts = allPosts.filter(function (post) { return ['2026-08-26-event-09-ulsan-family-event', '2026-08-26-event-10-ulsan-weekly-event', '2026-08-25-welfare-09-ulsan-welfare-support'].indexOf(post.slug) === -1; }); const latestPosts = homePosts.slice(0, 4); const latestCardPosts = homePosts.slice(4, 8); const recommendedPosts = homePosts.slice(8, 12);
+export default function Home() { const allPosts = getAllPosts(); const homePosts = allPosts.filter(function (post) { return ['2026-08-26-event-09-ulsan-family-event', '2026-08-26-event-10-ulsan-weekly-event', '2026-08-25-welfare-09-ulsan-welfare-support'].indexOf(post.slug) === -1; }); const latestPosts = homePosts.slice(0, 4); const latestCardPosts = homePosts.slice(4, 8); const todayKst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10); const isStillOpen = function (post: { applicationEnd?: string }) { return !post.applicationEnd || post.applicationEnd.slice(0, 10) >= todayKst; }; const openRest = homePosts.slice(8).filter(function (post) { return Boolean(post.applicationEnd) && isStillOpen(post); }); const recommendedPosts = (openRest.length >= 4 ? openRest : [...openRest, ...homePosts.slice(8).filter(function (post) { return openRest.indexOf(post) === -1 && isStillOpen(post); })]).slice(0, 4);
 
   // 6개의 바로가기 링크
   const shortcutCards = [
@@ -57,10 +57,10 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
   const latestCardVisuals = homeVisuals.slice(latestPosts.length, latestPosts.length + latestCardPosts.length); const recommendedVisuals = homeVisuals.slice(latestPosts.length + latestCardPosts.length);
 
   const faqPreviewItems = [
-    { question: '울산 청년월세 지원은 어디서 신청하나요?', category: '경제 정보' },
-    { question: '울산 대형폐기물 신고는 어떻게 하나요?', category: '생활 정보' },
-    { question: '울산 야간약국은 어디서 찾을 수 있나요?', category: '생활 정보' },
-    { question: '울산 주말 행사는 어디서 확인하나요?', category: '행사·축제' },
+    { question: '울산 청년월세 지원은 어디서 신청하나요?', category: '경제 정보', answer: '모집 시기마다 울산시 또는 정부24 공고로 신청합니다. 대상·소득 기준·서류를 공고문에서 확인하세요.' },
+    { question: '울산 대형폐기물 신고는 어떻게 하나요?', category: '생활 정보', answer: '거주지 구·군청 신고 페이지나 접수 창구에서 신청합니다. 품목별 수수료와 수거일을 먼저 확인하세요.' },
+    { question: '울산 야간약국은 어디서 찾을 수 있나요?', category: '생활 정보', answer: '응급의료포털 E-Gen이나 119·129로 운영 중인 약국을 확인할 수 있습니다. 방문 전 전화 확인이 안전합니다.' },
+    { question: '울산 주말 행사는 어디서 확인하나요?', category: '행사·축제', answer: '울산시 공식 공지와 이 사이트의 행사·축제 카테고리에서 주말 일정을 모아 볼 수 있습니다.' },
   ];
 
   const topKeywords = [
@@ -328,13 +328,6 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                       {/* 상단 정보 영역 */}
                       <div className="flex flex-col flex-1">
 
-                        {/* Date */}
-                        <div className="mb-1.5 flex flex-wrap gap-2 items-center">
-                          <div className="text-[12px] text-slate-500 font-bold bg-slate-100 px-2.5 py-0.5 rounded-full w-fit">
-                            📅 {post.date}
-                          </div>
-                          <span className="text-[10px] font-black tracking-[0.18em] text-[#C9A857] uppercase"></span>
-                        </div>
 
                         <h3 className="text-[20px] md:text-[22px] font-black text-[#1F2937] mb-1.5 group-hover:text-[#C9A857] transition-colors line-clamp-2 leading-snug break-keep shrink-0">
                           {post.title}
@@ -406,7 +399,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                       {item.question}
                     </h3>
                     <p className="text-[14px] text-slate-500 leading-relaxed break-keep">
-                      핵심 답변과 관련 정보를 FAQ 페이지에서 바로 확인할 수 있습니다.
+                      {item.answer}
                     </p>
                   </div>
                   <div className="pt-4 mt-auto border-t border-slate-100 text-[#0F1A2B] font-bold group-hover:text-[#C9A857] transition-colors">
