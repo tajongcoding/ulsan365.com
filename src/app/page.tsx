@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getAllPosts } from '../lib/posts';
 import { getPostVisualsForList } from '../lib/postVisuals';
@@ -146,7 +146,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
               <Link
                 key={item.slug}
                 href={`/blog/${item.slug}`}
-                className={`group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 ${index === 0 ? 'col-span-2 h-[200px]' : 'h-[145px]'}`}
+                className={`group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 ${index === 0 ? 'col-span-2 aspect-video' : 'aspect-video'}`}
               >
                 <SafeImage
                   src={item.heroImage}
@@ -306,7 +306,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                     className="bg-white rounded-[12px] border-[3px] border-[#0F1A2B] shadow-sm hover:shadow-lg hover:border-[#C9A857] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden group h-full"
                   >
                     {/* 이미지 창 280px 유지 */}
-                    <div className="relative w-full h-[220px] md:h-[230px] bg-slate-100 overflow-hidden border-b-[3px] border-[#0F1A2B] shrink-0">
+                    <div className="relative w-full aspect-video bg-slate-100 overflow-hidden border-b-[3px] border-[#0F1A2B] shrink-0">
                       <SafeImage 
                         src={heroImage}
                         fallbackSrc={fallbackImage}
