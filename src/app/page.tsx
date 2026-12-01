@@ -159,6 +159,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                   <span className={`inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border ${item.badgeClass} backdrop-blur-md shadow-sm transition-colors group-hover:border-[#C9A857]/50`}>
                     {item.category}
                   </span>
+                  {!isStillOpen(item) ? <span className="inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border border-slate-300 bg-slate-700/90 text-white">마감</span> : null}
                   <span className="inline-flex h-[34px] items-center px-0.5 text-[12px] md:text-[13px] font-extrabold text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.55)]">
                     {formatDisplayDate(item.date)}
                   </span>
@@ -318,6 +319,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                         <span className={`inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border ${badgeClass} backdrop-blur-md shadow-sm transition-colors group-hover:border-[#C9A857]/50`}>
                           {post.category}
                         </span>
+                        {!isStillOpen(post) ? <span className="inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border border-slate-300 bg-slate-700/90 text-white">마감</span> : null}
                         <span className="inline-flex h-[34px] items-center px-0.5 text-[12px] md:text-[13px] font-extrabold text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.55)]">
                           {formatDisplayDate(post.date)}
                         </span>
