@@ -1,43 +1,64 @@
 ---
-title: 울산 야간약국 찾을 때 가장 빠른 방법
-pubDate: "2026-08-25"
-summary: "급할 때 바로 찾을 수 있는 울산 야간약국 확인법입니다."
-category: 생활
-tags:
-  - 울산
-  - 생활
-  - 자동생성
+{
+  "title": "울산 야간·휴일 약국 찾기, 공식 조회와 방문 전 확인 방법",
+  "date": "2026-08-25",
+  "summary": "울산 야간·휴일 약국을 E-Gen과 휴일지킴이약국에서 찾고, 출발 전 약국에 실제 운영과 조제 가능 시간을 확인하는 방법입니다.",
+  "category": "생활",
+  "tags": [
+    "울산",
+    "생활",
+    "야간약국"
+  ],
+  "images": [
+    "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-00.webp",
+    "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-01.webp",
+    "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-02.webp",
+    "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-03.webp",
+    "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-04.webp",
+    "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-05.webp",
+    "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-06.webp"
+  ]
+}
 ---
 
-![울산 야간약국 찾을 때 가장 빠른 방법 1](https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=1400)
-![울산 야간약국 찾을 때 가장 빠른 방법 2](https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=1400)
-![울산 야간약국 찾을 때 가장 빠른 방법 3](https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&q=80&w=1400)
-![울산 야간약국 찾을 때 가장 빠른 방법 4](https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&q=80&w=1400)
-![울산 야간약국 찾을 때 가장 빠른 방법 5](https://images.unsplash.com/photo-1583912267550-75846eb5bbf6?auto=format&fit=crop&q=80&w=1400)
-![울산 야간약국 찾을 때 가장 빠른 방법 6](https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&q=80&w=1400)
+# 울산 야간·휴일 약국 찾기, 공식 조회와 방문 전 확인 방법
 
-## 핵심 요약
-울산 야간약국 찾을 때 가장 빠른 방법에 대해 울산 시민 기준으로 꼭 알아야 할 내용만 먼저 정리했습니다.
+울산 야간·휴일 약국을 E-Gen과 휴일지킴이약국에서 찾고, 출발 전 약국에 실제 운영과 조제 가능 시간을 확인하는 방법입니다.
 
-## 이런 분께 도움됩니다
-- 울산에서 관련 정보를 빠르게 찾고 싶은 분
-- 신청 조건이나 이용 방법이 헷갈리는 분
-- 방문 전 핵심만 먼저 확인하고 싶은 분
+## 야간·휴일에 약국 찾기
 
-## 준비할 것
-- 본인 확인 정보
-- 운영 시간 및 장소 확인
-- 공식 안내 페이지 재확인
+![야간·휴일에 약국 찾기](/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-01.webp)
 
-## 이용 방법
-1. 공식 안내를 먼저 확인합니다.
-2. 대상 조건을 점검합니다.
-3. 필요한 준비물을 챙깁니다.
-4. 온라인 또는 현장 이용을 진행합니다.
+울산에서 야간이나 휴일에 약국을 찾을 때는 [응급의료포털 E-Gen 약국 찾기](https://www.e-gen.or.kr/egen/search_pharmacy.do) 또는 [대한약사회 휴일지킴이약국](https://www.pharm114.or.kr/)을 이용합니다.
 
-## 놓치기 쉬운 포인트
-- 운영 기준은 시기별로 달라질 수 있습니다.
-- 최신 공지 여부를 반드시 다시 확인하는 것이 좋습니다.
+## 방문할 구·군과 시간 확인
 
-## 마무리
-이 글은 울산 시민이 실제로 자주 찾는 내용을 기준으로 정리했습니다. 세부 기준은 관련 기관의 최신 공지를 함께 확인하세요.
+![방문할 구·군과 시간 확인](/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-02.webp)
+
+울산광역시를 선택하고 중구·남구·동구·북구·울주군 가운데 방문할 지역을 찾습니다. 검색 결과에서 영업 시간, 주소, 전화번호를 확인하세요.
+
+## 가까운 약국이 닫았을 때
+
+![가까운 약국이 닫았을 때](/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-03.webp)
+
+가까운 곳에서 영업 중인 약국이 보이지 않으면 인접 동이나 구·군으로 검색 범위를 넓혀 보세요. 검색 결과의 주소와 영업 시간을 함께 비교하면 이동 계획을 세우기 쉽습니다.
+
+## 지도에서 공공심야약국 찾기
+
+![지도에서 공공심야약국 찾기](/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-04.webp)
+
+[휴일지킴이약국](https://www.pharm114.or.kr/)의 공공심야약국 목록에서 가까운 곳을 찾습니다. 표시된 영업 시간과 당일 운영이 다를 수 있으므로 출발 전에 약국에 직접 전화하세요.
+
+## 응급상황과 일반 약국 문의
+
+![응급상황과 일반 약국 문의](/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-05.webp)
+
+응급상황이면 119에 신고하세요. 일반적인 약국 방문 여부는 공식 포털에서 검색한 뒤 해당 약국에 직접 문의하세요.
+
+## 처방전이 있다면
+
+![처방전이 있다면](/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-06.webp)
+
+방문하려는 약국에서 처방전 조제가 가능한지 미리 확인하세요. 영업 종료 시각과 조제 마감 시각은 다를 수 있습니다.
+
+※ 본문 이미지는 이해를 돕기 위한 AI 일러스트입니다.
