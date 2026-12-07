@@ -42,32 +42,56 @@
 | **주요 내용** | 크리스마스 테마 독서, 만들기 체험, 연말 특강 |
 | **안내 출처** | [국민일보 행사 안내](https://www.kmib.co.kr/article/20261201500496) · [동구 통합도서관 공식 프로그램 목록](https://library.donggu.ulsan.kr/main/edusat/list.do) |
 
-## 1. 참여 도서관 6개소 안내
+**참여 도서관 6개소 안내**
 
 동구 관내 작은도서관과 특화 도서관, 청소년 복합공간 등 6곳에서 분산 운영되어 가까운 생활권에서 참여하기 좋습니다([동구 통합도서관 신청 안내](https://library.donggu.ulsan.kr/main/edusat/list.do)).
 
+## 어린이 그림책과 읽기 프로그램
+
 ![유아 그림책 읽기 프로그램](/images/info/2026-12-08/2026-12-08-event-ulsan-donggu-library-christmas-01.webp)
+
+그림책과 체험 프로그램은 연령에 맞는 회차를 확인하세요.
 
 * **책놀이터 북적북적** · **꽃바위 작은도서관**
 * **화정 아이꿈누리 도서관** · **전하 작은도서관**
 
+## 크리스마스 만들기 체험
+
 ![어린이 크리스마스 공예 만들기](/images/info/2026-12-08/2026-12-08-event-ulsan-donggu-library-christmas-02.webp)
+
+재료나 준비물이 필요한 프로그램은 강좌별 안내를 참고하세요.
+
+## 청소년을 위한 연말 프로그램
 
 ![청소년 복합문화공간 독서 모습](/images/info/2026-12-08/2026-12-08-event-ulsan-donggu-library-christmas-03.webp)
 
+틈1219 프로그램은 회차별 신청 대상과 접수일을 확인해야 합니다.
+
 * **마성 만화도서관** · **청소년복합문화공간 틈1219**
+
+## 마성만화도서관에서 열리는 프로그램
 
 ![만화도서관 책 열람 모습](/images/info/2026-12-08/2026-12-08-event-ulsan-donggu-library-christmas-04.webp)
 
-## 2. 세대별 참여 포인트
+마성만화도서관 프로그램도 강좌별로 신청 방법이 다를 수 있습니다.
+
+**세대별 참여 포인트**
 
 유아·초등 대상 그림책·공예 활동부터 청소년·성인 대상 연말 문화 특강까지 연령대별 프로그램이 준비돼 있습니다([동구 통합도서관 공식 프로그램 목록](https://library.donggu.ulsan.kr/main/edusat/list.do)).
 
+## 청소년·성인 연말 특강
+
 ![성인 대상 연말 인문학 특강](/images/info/2026-12-08/2026-12-08-event-ulsan-donggu-library-christmas-05.webp)
+
+같은 날 열려도 강좌마다 정원과 대상이 다릅니다.
+
+## 강좌별 접수 확인
 
 ![겨울 저녁 따뜻한 도서관 외경](/images/info/2026-12-08/2026-12-08-event-ulsan-donggu-library-christmas-06.webp)
 
-## 3. 방문 전 확인사항
+방문 전에 신청 가능 여부를 공식 목록에서 확인하세요.
+
+**방문 전 확인사항**
 
 행사 운영 기간은 신청 기간과 다릅니다. 예를 들어 [꽃바위작은도서관 크리스마스 행사](https://library.donggu.ulsan.kr/main/edusat/view.do?edu_idx=1731)는 12월 19일에 열리며 안내된 접수 기간은 12월 8일 10시부터 12월 12일 18시까지입니다. 이미 접수가 끝난 강좌도 있으므로 [동구 통합도서관 프로그램 신청 페이지](https://library.donggu.ulsan.kr/main/edusat/list.do)에서 강좌별 접수 상태와 재료비를 확인하세요.
 
