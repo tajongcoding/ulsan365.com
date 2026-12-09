@@ -48,6 +48,8 @@
 
 ![양식장을 점검하는 청년 어업인 삽화](/images/info/2026-12-10/2026-12-10-economy-ulsan-youth-fishing-settlement-2027-02.webp)
 
+## 신청 제한과 예외
+
 겸업·상근 근로 및 다른 지원금 수급은 자격에 영향을 줄 수 있습니다. 예외 기준과 제출 서류는 거주지 공고의 첨부파일을 확인하세요.
 
 ![부두의 장갑과 구명장비 삽화](/images/info/2026-12-10/2026-12-10-economy-ulsan-youth-fishing-settlement-2027-03.webp)
