@@ -38,6 +38,20 @@ function formatDate(date: unknown): string {
   return '';
 }
 
+// Keep the same visibility rule in manual and daily static builds (Asia/Seoul).
+// Filename-date filtering preserves the existing daily deployment convention;
+// scheduledPublishDate also supports rescheduling without changing the article URL.
+function isPostVisible(fileName: string, scheduledPublishDate: unknown, now = new Date()): boolean {
+  const today = new Date(now.getTime() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const filenameDate = fileName.match(/^(\d{4}-\d{2}-\d{2})-/)?.[1];
+  if (filenameDate && filenameDate > today) return false;
+  if (scheduledPublishDate !== undefined && scheduledPublishDate !== null) {
+    const scheduled = formatDate(scheduledPublishDate);
+    return /^\d{4}-\d{2}-\d{2}$/.test(scheduled) && scheduled <= today;
+  }
+  return true;
+}
+
 function normalizeCategory(category: unknown): string {
   const value = String(category || '기타').trim();
 
@@ -173,6 +187,7 @@ export function getAllPosts(): PostMeta[] {
         const fullPath = path.join(postsDirectory, fileName);
         const fileContents = fs.readFileSync(fullPath, 'utf8');
         const { data, content } = matter(fileContents); // frontmatter 파싱
+        if (!isPostVisible(fileName, data.scheduledPublishDate)) return null;
 
         // 1. 핵심 요약 박스 추출 (제목 포함 전체 내용)
         const summaryMatch = content.match(/(> ### 📝 한눈에 보는 핵심 요약\n[\s\S]*?)\n\n---/);
@@ -254,6 +269,7 @@ export function getPostBySlug(slug: string): Post | null {
 
   const fileContents = fs.readFileSync(fullPath, 'utf8');
   const { data, content } = matter(fileContents);
+  if (!isPostVisible(`${slug}.md`, data.scheduledPublishDate)) return null;
   const frontmatterImages = Array.isArray(data.images) ? data.images.map(String).filter(Boolean) : [];
   const contentImages = extractContentImages(content);
   const postImages = uniqueStrings([...frontmatterImages, ...contentImages]);
