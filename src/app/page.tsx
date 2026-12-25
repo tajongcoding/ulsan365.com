@@ -23,6 +23,7 @@ export const metadata: Metadata = { title: '울산365 | 복지·지원금·행�
 const categoryColorMap: Record<string, string> = { '복지': 'bg-rose-50/95 text-rose-700 border-rose-200',
   '경제': 'bg-indigo-50/95 text-indigo-700 border-indigo-200',
   '생활': 'bg-sky-50/95 text-sky-700 border-sky-200',
+  '건강': 'bg-teal-50/95 text-teal-700 border-teal-200',
   '행사': 'bg-amber-50/95 text-amber-700 border-amber-200',
   '명소': 'bg-emerald-50/95 text-emerald-700 border-emerald-200', };
 
@@ -30,6 +31,7 @@ const popularCategoryLabelMap: Record<string, string> = {
   '복지': '복지정보',
   '경제': '경제정보',
   '생활': '생활정보',
+  '건강': '건강의료',
   '행사': '행사축제',
   '명소': '관광·명소',
 };
@@ -57,7 +59,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
     { title: '생활 정보', icon: '🏘️', link: '/blog?category=%EC%83%9D%ED%99%9C' },
     { title: '행사·축제', icon: '🎉', link: '/blog?category=%ED%96%89%EC%82%AC' },
     { title: '관광·명소', icon: '📸', link: '/blog?category=%EB%AA%85%EC%86%8C' },
-    { title: 'FAQ', icon: '🤔', link: '/qna' },
+    { title: '건강·의료', icon: '🩺', link: '/blog?category=%EA%B1%B4%EA%B0%95' },
   ];
 
   const homeVisuals = getPostVisualsForList([...latestPosts, ...latestCardPosts, ...recommendedPosts]);

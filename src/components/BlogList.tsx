@@ -93,6 +93,7 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                   post.category === '생활' ? '오늘 꼭 확인' :
                   post.category === '행사' ? '이번 주 추천' :
                   post.category === '경제' ? '지원금 체크' :
+                  post.category === '건강' ? '꼭 알아두기' :
                   '읽을수록 재밌음';
 
                 return (

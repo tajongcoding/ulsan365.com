@@ -175,6 +175,21 @@ const categoryThemes: Record<string, CategoryTheme> = {
       ulsanLocalPhotos.city,
     ],
   },
+  건강: {
+    label: '건강·의료정보',
+    toneName: 'Care Teal',
+    toneDescription: '차분한 건강 안내 톤',
+    badgeClass: 'bg-teal-50/95 text-teal-700 border border-teal-200',
+    overlayClass: 'from-teal-950/72 via-slate-900/28 to-transparent',
+    surfaceClass: 'from-teal-50 via-white to-cyan-50',
+    accentClass: 'text-teal-600',
+    images: [
+      'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=1400',
+      'https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&q=80&w=1400',
+      'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&q=80&w=1400',
+      ulsanLocalPhotos.city,
+    ],
+  },
   행사: {
     label: '행사·축제 정보',
     toneName: 'Festival Amber',

@@ -28,6 +28,7 @@ function HeaderInner() {
     { name: '생활 정보', path: '/blog?category=%EC%83%9D%ED%99%9C' },
     { name: '행사·축제', path: '/blog?category=%ED%96%89%EC%82%AC' },
     { name: '관광·명소', path: '/blog?category=%EB%AA%85%EC%86%8C' },
+    { name: '건강·의료정보', path: '/blog?category=%EA%B1%B4%EA%B0%95' },
     { name: 'FAQ', path: '/qna', highlight: true },
     { name: '문의·제보', path: '/inquiry' },
   ];

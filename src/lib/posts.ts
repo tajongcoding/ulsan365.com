@@ -56,6 +56,7 @@ function isPostVisible(fileName: string, scheduledPublishDate: unknown, now = ne
 function normalizeCategory(category: unknown): string {
   const value = String(category || '기타').trim();
 
+  if (value.includes('건강') || value.includes('의료')) return '건강';
   if (value.includes('복지')) return '복지';
   if (value.includes('경제')) return '경제';
   if (value.includes('생활')) return '생활';
@@ -241,7 +242,7 @@ export function getAllPosts(): PostMeta[] {
     .map(post => post as PostMeta); // 정상적으로 읽은 글만 필터링 후 캐스팅
 
   // 날짜 내림차순 정렬 (최신 글이 먼저)
-  const categoryOrder = ['복지', '경제', '생활', '행사', '명소'];
+  const categoryOrder = ['복지', '경제', '생활', '건강', '행사', '명소'];
 
   posts.sort((a, b) => {
     if (a.date === b.date) {
