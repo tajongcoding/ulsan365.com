@@ -263,10 +263,10 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
           href={`/blog/${post.slug}`}
           className="group flex items-center gap-3 rounded-xl border border-slate-200 p-2.5 hover:border-[#C9A857] hover:bg-slate-50 transition-all"
         >
-          <span className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg bg-[#0F1A2B] text-white text-[15px] sm:text-[18px] font-black flex items-center justify-center shrink-0 shadow-sm">
+          <span className="hidden sm:flex w-11 h-11 rounded-lg bg-[#0F1A2B] text-white text-[18px] font-black items-center justify-center shrink-0 shadow-sm">
             {idx + 1}
           </span>
-          <span className={`hidden sm:grid h-12 w-14 shrink-0 place-items-center rounded-lg border px-1 text-center text-[14px] font-black leading-[1.02] tracking-tight ${post.badgeClass}`}>
+          <span className={`grid h-12 w-12 sm:w-14 shrink-0 place-items-center rounded-lg border px-1 text-center text-[14px] font-black leading-[1.02] tracking-tight ${post.badgeClass}`}>
             <span>
               <span className="block">{categoryTop}</span>
               <span className="block">{categoryBottom}</span>
@@ -276,7 +276,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
             <span className="font-bold text-[15px] leading-snug text-[#0F1A2B] line-clamp-2 break-keep">{post.title}</span>
             <span className="mt-0.5 block truncate text-[12px] font-bold text-slate-500">{formatDisplayDate(post.date)}</span>
           </span>
-          <div className="relative hidden sm:block h-14 w-20 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
+          <div className="relative h-14 w-16 sm:w-20 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
             <SafeImage
               src={post.heroImage}
               fallbackSrc={post.fallbackImage}
