@@ -249,8 +249,8 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
         
 <section className="mb-8 bg-white border-[2px] border-[#0F1A2B] rounded-2xl p-5 shadow-sm">
   <div className="flex items-center justify-between mb-4">
-    <h2 className="text-[22px] md:text-[24px] font-black text-[#0F1A2B]">🔥 추천 정보 TOP4</h2>
-    <span className="text-[13px] font-bold text-slate-500">엄선한 울산 생활정보</span>
+    <h2 className="text-[22px] md:text-[24px] font-black text-[#0F1A2B] break-keep">🔥 추천 정보 TOP4</h2>
+    <span className="hidden sm:inline text-[13px] font-bold text-slate-500">엄선한 울산 생활정보</span>
   </div>
 
   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -263,20 +263,20 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
           href={`/blog/${post.slug}`}
           className="group flex items-center gap-3 rounded-xl border border-slate-200 p-2.5 hover:border-[#C9A857] hover:bg-slate-50 transition-all"
         >
-          <span className="w-11 h-11 rounded-lg bg-[#0F1A2B] text-white text-[18px] font-black flex items-center justify-center shrink-0 shadow-sm">
+          <span className="w-8 h-8 sm:w-11 sm:h-11 rounded-lg bg-[#0F1A2B] text-white text-[15px] sm:text-[18px] font-black flex items-center justify-center shrink-0 shadow-sm">
             {idx + 1}
           </span>
-          <span className={`grid h-12 w-14 shrink-0 place-items-center rounded-lg border px-1 text-center text-[14px] font-black leading-[1.02] tracking-tight ${post.badgeClass}`}>
+          <span className={`hidden sm:grid h-12 w-14 shrink-0 place-items-center rounded-lg border px-1 text-center text-[14px] font-black leading-[1.02] tracking-tight ${post.badgeClass}`}>
             <span>
               <span className="block">{categoryTop}</span>
               <span className="block">{categoryBottom}</span>
             </span>
           </span>
           <span className="flex min-w-0 flex-1 flex-col">
-            <span className="font-bold text-[15px] leading-snug text-[#0F1A2B] line-clamp-2 break-all">{post.title}</span>
+            <span className="font-bold text-[15px] leading-snug text-[#0F1A2B] line-clamp-2 break-keep">{post.title}</span>
             <span className="mt-0.5 block truncate text-[12px] font-bold text-slate-500">{formatDisplayDate(post.date)}</span>
           </span>
-          <div className="relative h-14 w-20 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
+          <div className="relative hidden sm:block h-14 w-20 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
             <SafeImage
               src={post.heroImage}
               fallbackSrc={post.fallbackImage}
