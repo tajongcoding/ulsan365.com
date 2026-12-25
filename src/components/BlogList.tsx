@@ -113,8 +113,8 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                     </div>
 
                     <div className="relative z-10 p-4 md:p-5 flex flex-col h-full">
-                      <div className="flex items-start">
-                        <span className={`text-[12px] md:text-[13px] tracking-widest font-black backdrop-blur-md px-3 py-1.5 rounded-lg shadow-sm ${badgeClass}`}>
+                      <div className="flex items-start justify-end">
+                        <span className={`text-[11px] md:text-[12px] tracking-wider font-black backdrop-blur-md px-2.5 py-1 rounded-full shadow-sm ${badgeClass}`}>
                           {post.category}
                         </span>
                       </div>
