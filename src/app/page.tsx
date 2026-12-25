@@ -266,6 +266,9 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
           <span className="hidden sm:flex w-11 h-11 rounded-lg bg-[#0F1A2B] text-white text-[18px] font-black items-center justify-center shrink-0 shadow-sm">
             {idx + 1}
           </span>
+          <span className="sm:hidden -mr-2 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0F1A2B] text-[11px] font-black text-white">
+            {idx + 1}
+          </span>
           <span className={`grid h-12 w-12 sm:w-14 shrink-0 place-items-center rounded-lg border px-1 text-center text-[14px] font-black leading-[1.02] tracking-tight ${post.badgeClass}`}>
             <span>
               <span className="block">{categoryTop}</span>
