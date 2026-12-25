@@ -272,9 +272,9 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
               <span className="block">{categoryBottom}</span>
             </span>
           </span>
-          <span className="min-w-0 flex-1">
-            <span className="block font-bold text-[15px] text-[#0F1A2B] line-clamp-1 break-keep">{post.title}</span>
-            <span className="block text-[12px] font-bold text-slate-500">{formatDisplayDate(post.date)}</span>
+          <span className="flex min-w-0 flex-1 flex-col">
+            <span className="font-bold text-[15px] leading-snug text-[#0F1A2B] line-clamp-2 break-all">{post.title}</span>
+            <span className="mt-0.5 block truncate text-[12px] font-bold text-slate-500">{formatDisplayDate(post.date)}</span>
           </span>
           <div className="relative h-14 w-20 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
             <SafeImage
