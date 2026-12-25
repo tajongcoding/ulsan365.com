@@ -114,8 +114,8 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
         <div className="absolute top-1/4 -right-20 w-96 h-96 bg-[#C9A857]/10 rounded-full blur-[100px] pointer-events-none"></div>
         <div className="absolute bottom-10 -left-10 w-64 h-64 bg-blue-500/10 rounded-full blur-[80px] pointer-events-none"></div>
         
-        <div className="relative z-10 max-w-6xl mx-auto w-full grid lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
-          <div className="flex flex-col items-start gap-4">
+        <div className="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
+          <div className="flex min-w-0 flex-col items-start gap-4">
             <div className="inline-block bg-[#1F2937]/50 backdrop-blur-sm border border-[#C9A857]/40 rounded-full px-4 py-1.5 text-[14px] md:text-[17px] font-[700] text-[#C9A857] tracking-wide">
               오늘 울산에서 꼭 알아야 할 정보
             </div>
@@ -133,8 +133,8 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
               청년정책, 복지혜택, 생활 꿀팁, 야간약국, 행사·명소 정보를
               울산 시민 눈높이에 맞춰 쉽고 빠르게 정리해드립니다.
             </p>
-            <div className="w-full overflow-x-auto pt-1 [scrollbar-width:none] [-ms-overflow-style:none]">
-              <div className="flex flex-nowrap gap-2 min-w-max pr-4">
+            <div className="w-full pt-1">
+              <div className="flex flex-wrap gap-2">
                 {topKeywords.map((keyword) => (
                   <Link
                     key={keyword.label}
