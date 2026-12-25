@@ -108,7 +108,7 @@ export default function CoupangBanner({ variant = 'default', topic = 'default' }
           <div className="text-[14px] md:text-[15px] text-slate-500 font-[600] text-center md:text-right leading-relaxed mt-2 md:mt-0 border-t md:border-t-0 md:border-l border-slate-100 pt-4 md:pt-0 md:pl-6">
             이 포스팅은 쿠팡 파트너스 활동의 일환으로,<br />
             이에 따른 일정액의 수수료를 제공받습니다.<br />
-            수익금은 <strong className="text-[#C9A857] text-[16px] md:text-[17px] font-extrabold">울산 365 포탈정보</strong> 서비스 운영비로 사용됩니다.
+            수익금은 <strong className="text-[#C9A857] text-[16px] md:text-[17px] font-extrabold">울산365</strong> 서비스 운영비로 사용됩니다.
           </div>
         </div>
       </a>

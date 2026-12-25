@@ -4,8 +4,8 @@ import CoupangBanner from '@/components/CoupangBanner';
 import { absoluteUrl } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: '울산 365 포탈정보 소개 | 울산 생활정보 포털',
-  description: '울산 365 포탈정보가 어떤 목적과 기준으로 울산 생활정보를 정리하는지 소개합니다.',
+  title: '울산365 소개 | 울산 생활정보 포털',
+  description: '울산365가 어떤 목적과 기준으로 울산 생활정보를 정리하는지 소개합니다.',
   alternates: {
     canonical: absoluteUrl('/about'),
   },
@@ -27,7 +27,7 @@ ABOUT ULSAN 365
             매일이 특별해지는 공간
           </h1>
           <p className="text-slate-300 text-[18px] md:text-[20px] font-medium max-w-2xl mt-2 leading-relaxed break-keep">
-울산 365 포탈정보에서 내 일상에 꼭 필요한 생활 정보를 놓치지 마세요.
+울산365에서 내 일상에 꼭 필요한 생활 정보를 놓치지 마세요.
           </p>
         </div>
       </section>
@@ -37,12 +37,12 @@ ABOUT ULSAN 365
         <div className="bg-white rounded-3xl p-6 md:p-8 shadow-sm border-[2px] border-[#0F1A2B]">
           <h2 className="text-[28px] font-bold text-[#0F1A2B] mb-6 flex items-center gap-3">
             <span className="w-8 h-1 bg-[#C9A857] rounded-full"></span>
-            울산 365 포탈정보
+            울산365
           </h2>
           <div className="space-y-6 text-[16px] md:text-[18px] text-slate-600 leading-loose break-keep">
             <p>
-              안녕하세요! <strong>울산 365 포탈정보</strong>는 울산광역시 시민들의 더 나은 일상을 위해 만들어진 
-              <span className="text-[#0F1A2B] font-bold"> 생활 밀착형 공공 정보 안내 포털</span>입니다.
+              안녕하세요! <strong>울산365</strong>는 울산광역시 시민들의 더 나은 일상을 위해 만들어진 
+              <span className="text-[#0F1A2B] font-bold"> 생활 밀착형 정보 안내 포털</span>입니다.
             </p>
             <p>
               시청이나 관공서 홈페이지의 방대한 정보와 복잡한 메뉴 속에서 헤매셨나요? 우리 포털은 
@@ -56,12 +56,13 @@ ABOUT ULSAN 365
               복잡하고 딱딱한 행정 용어는 빼고, 동네 이웃이 친절하게 설명하듯 쉽고 부드럽게 쓰겠습니다.<br />
               누구나 스마트폰 하나로 울산의 좋은 소식들을 가장 먼저, 편안하게 받아보실 수 있도록 최선을 다하겠습니다.
             </p>
+            <p>울산365는 울산 시민이 운영하는 정보 안내 사이트이며, 울산광역시 및 공공기관의 공식 사이트가 아닙니다. 문의: help@asinayo.org</p>
             <div className="mt-6 text-right space-y-2">
               <p className="text-[16px] text-slate-500 leading-relaxed font-medium">
-                울산을 사랑하는 모든 시민들께 감사드립 니다.<br />
+                울산을 사랑하는 모든 시민들께 감사드립니다.<br />
                 앞으로도 더 나은 정보로 찾아뵙겠습니다.
               </p>
-              <p className="text-[18px] font-bold text-[#0F1A2B]">— 울산 365 포탈정보 일동직원 드림.</p>
+              <p className="text-[18px] font-bold text-[#0F1A2B]">— 울산365 운영진 드림.</p>
             </div>
           </div>
         </div>
