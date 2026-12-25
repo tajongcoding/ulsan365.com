@@ -40,7 +40,15 @@ if (category === '명소') return ['관광·', '명소'];
   return [label.slice(0, 2), label.slice(2, 4) || label.slice(0, 2)];
 }
 
-export default function Home() { const allPosts = getAllPosts(); const homePosts = allPosts.filter(function (post) { return ['2026-08-26-event-09-ulsan-family-event', '2026-08-26-event-10-ulsan-weekly-event', '2026-08-25-welfare-09-ulsan-welfare-support'].indexOf(post.slug) === -1; }); const latestPosts = homePosts.slice(0, 4); const latestCardPosts = homePosts.slice(4, 8); const todayKst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10); const isStillOpen = function (post: { applicationEnd?: string }) { return !post.applicationEnd || post.applicationEnd.slice(0, 10) >= todayKst; }; const openRest = homePosts.slice(8).filter(function (post) { return Boolean(post.applicationEnd) && isStillOpen(post); }); const recommendedPosts = (openRest.length >= 4 ? openRest : [...openRest, ...homePosts.slice(8).filter(function (post) { return openRest.indexOf(post) === -1 && isStillOpen(post); })]).slice(0, 4);
+export default function Home() { const allPosts = getAllPosts(); const homePosts = allPosts.filter(function (post) { return ['2026-08-26-event-09-ulsan-family-event', '2026-08-26-event-10-ulsan-weekly-event', '2026-08-25-welfare-09-ulsan-welfare-support'].indexOf(post.slug) === -1; }); const todayKst = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  // 접수 마감일(applicationEnd) 또는 행사 종료일(eventEnd)이 지난 글은 홈 화면에서 빼고 블로그 목록에만 남긴다.
+  const getEndDate = function (post: { applicationEnd?: string; eventEnd?: string }) { return (post.applicationEnd || post.eventEnd || '').slice(0, 10); };
+  const isStillOpen = function (post: { applicationEnd?: string; eventEnd?: string }) { const end = getEndDate(post); return !end || end >= todayKst; };
+  const openHomePosts = homePosts.filter(isStillOpen);
+  const latestPosts = openHomePosts.slice(0, 4); const latestCardPosts = openHomePosts.slice(4, 8);
+  const restPosts = openHomePosts.slice(8);
+  const openRest = restPosts.filter(function (post) { return Boolean(getEndDate(post)); });
+  const recommendedPosts = (openRest.length >= 4 ? openRest : [...openRest, ...restPosts.filter(function (post) { return openRest.indexOf(post) === -1; })]).slice(0, 4);
 
   // 6개의 바로가기 링크
   const shortcutCards = [
@@ -95,7 +103,6 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
     return `${year}년 ${month}월 ${day}일`; };
 
   const currentYear = new Date().getFullYear();
-  const latestDisplayDate = latestPosts[0] ? formatDisplayDate(latestPosts[0].date) : '';
 
   return (
     <main className="min-h-screen bg-[#F5F7FA] text-[#1F2937] font-sans selection:bg-[#C9A857]/30">
@@ -224,11 +231,6 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                   <div className={`inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border ${badgeStyle} transition-colors group-hover:border-[#C9A857]/50`}>
                     {item.category}
                   </div>
-                  {latestDisplayDate ? (
-                    <span className="inline-flex h-[34px] items-center px-0.5 text-[12px] md:text-[13px] font-extrabold text-slate-500">
-                      {latestDisplayDate}
-                    </span>
-                  ) : null}
                 </div>
                 <h3 className="text-[20px] md:text-[22px] font-black text-[#0F1A2B] mb-2 break-keep group-hover:text-[#C9A857] transition-colors">{item.title}</h3>
                 <p className="flex-1 text-slate-600 text-[16px] leading-relaxed break-keep">{item.desc}</p>
@@ -270,8 +272,9 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
               <span className="block">{categoryBottom}</span>
             </span>
           </span>
-          <span className="min-w-0 flex-1 font-bold text-[15px] text-[#0F1A2B] line-clamp-1 break-keep">
-            {post.title}
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold text-[15px] text-[#0F1A2B] line-clamp-1 break-keep">{post.title}</span>
+            <span className="block text-[12px] font-bold text-slate-500">{formatDisplayDate(post.date)}</span>
           </span>
           <div className="relative h-14 w-20 shrink-0 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
             <SafeImage
@@ -428,8 +431,8 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
       {/* 4. 푸터 영역 */}
       <footer className="bg-[#0F1A2B] border-t-4 border-[#C9A857] py-8 text-center px-6 text-[#6B7280] flex flex-col items-center">
         <div className="max-w-6xl w-full flex flex-col items-center gap-3">
-          <p className="text-2xl font-black text-white/50 tracking-[0.2em] lowercase mb-2">
-            ulsan365.com
+          <p className="text-2xl font-black text-white/50 tracking-[0.2em] mb-2">
+            울산365
           </p>
           <div className="flex flex-wrap justify-center gap-6 text-[15px] md:text-[16px] font-[600] text-slate-300">
             <Link href="/privacy" className="hover:text-white transition-colors">개인정보처리방침</Link>

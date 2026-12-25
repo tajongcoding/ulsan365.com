@@ -47,7 +47,7 @@ export default function AppSection() {
           <div className="group h-full rounded-[24px] border-[2px] border-[#0F1A2B] bg-white p-5 md:p-6 shadow-sm hover:shadow-md hover:border-[#C9A857] hover:-translate-y-1 transition-all duration-300 overflow-hidden">
             <div className="text-[#C9A857] font-extrabold text-[14px] uppercase tracking-widest mb-3 flex items-center gap-2">
               <span className="w-8 h-px bg-[#C9A857]"></span>
-              Digital Ulsan Life
+              울산 생활 앱
             </div>
             <div className="flex items-center gap-4">
               <div className="flex h-[88px] w-[88px] items-center justify-center rounded-[22px] border-[2px] border-slate-200 bg-[#F5F7FA] text-[46px] shadow-inner md:h-[104px] md:w-[104px] md:text-[56px] group-hover:bg-[#0F1A2B] group-hover:text-[#C9A857] transition-colors duration-300">
