@@ -938,7 +938,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   '2026-02-26-life-05-civil-machine-guide': 'https://images.unsplash.com/photo-1573164574511-73c773193279?auto=format&fit=crop&q=80&w=1400',
   '2026-02-25-life-04-move-in-report-guide': 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=1400',
   '2026-02-24-life-03-waste-disposal-guide': 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=1400',
-  '2026-02-23-life-02-night-clinic-guide': 'https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&q=80&w=1400',
+  '2026-02-23-life-02-night-clinic-guide': '/images/info/2026-12-27/2026-02-23-life-02-night-clinic-guide-00.webp',
   '2026-02-22-life-01-bus-transfer-guide': 'https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&q=80&w=1400',
 };
 
