@@ -18,7 +18,7 @@ export default function AboutPage() {
       <section className="relative overflow-hidden bg-[#0F1A2B] text-white py-14 md:py-16 px-4 md:px-5 border-b-[4px] border-[#C9A857]">
         <div className="absolute top-1/4 -right-20 w-96 h-96 bg-[#C9A857]/10 rounded-full blur-[100px] pointer-events-none"></div>
         <div className="max-w-3xl mx-auto w-full text-center relative z-10 flex flex-col items-center gap-5">
-          <div className="inline-flex items-center gap-2 bg-[#1F2937]/50 border border-[#C9A857]/30 rounded-full px-5 py-2 text-[14px] font-[600] text-[#C9A857] tracking-widest">
+          <div className="inline-flex items-center gap-2 bg-[#1F2937]/50 border border-[#C9A857]/30 rounded-lg px-5 py-2 text-[14px] font-[600] text-[#C9A857] tracking-widest">
             <span className="w-1.5 h-1.5 bg-[#C9A857] rounded-full animate-pulse"></span>
 ABOUT ULSAN 365
           </div>

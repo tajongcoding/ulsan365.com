@@ -79,10 +79,10 @@ export default function HomeNoticePopup({
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-end gap-2">
-            <button type="button" onClick={() => closePopup(true)} className="rounded-full border border-white/30 px-3 py-1.5 text-[12px] font-black text-slate-100 hover:border-[#C9A857] hover:text-[#C9A857]">
+            <button type="button" onClick={() => closePopup(true)} className="rounded-lg border border-white/30 px-3 py-1.5 text-[12px] font-black text-slate-100 hover:border-[#C9A857] hover:text-[#C9A857]">
               오늘 숨기기
             </button>
-            <button type="button" onClick={() => closePopup(false)} className="rounded-full border border-[#C9A857]/50 bg-[#C9A857]/10 px-3 py-1.5 text-[12px] font-black text-[#F6D98A] hover:bg-[#C9A857]/20">
+            <button type="button" onClick={() => closePopup(false)} className="rounded-lg border border-[#C9A857]/50 bg-[#C9A857]/10 px-3 py-1.5 text-[12px] font-black text-[#F6D98A] hover:bg-[#C9A857]/20">
               닫기
             </button>
           </div>

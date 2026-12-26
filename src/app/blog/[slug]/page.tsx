@@ -346,7 +346,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
           />
           <div className={`px-5 py-4 bg-gradient-to-r ${visuals.surfaceClass} border-t border-slate-200`}>
             <div className="flex flex-wrap items-center gap-2 mb-1.5">
-              <span className={`inline-flex rounded-full px-2.5 py-1 text-[13px] font-black ${visuals.badgeClass}`}>
+              <span className={`inline-flex rounded-lg px-2.5 py-1 text-[13px] font-black ${visuals.badgeClass}`}>
                 {post.category}
               </span>
             </div>
@@ -358,27 +358,27 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
           <div className="flex flex-wrap items-center gap-3 mb-6">
             <Link
               href="/blog"
-              className="inline-flex items-center gap-1.5 text-[14px] md:text-[15px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full hover:bg-blue-100 hover:border-blue-300 transition-all shadow-sm"
+              className="inline-flex items-center gap-1.5 text-[14px] md:text-[15px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-lg hover:bg-blue-100 hover:border-blue-300 transition-all shadow-sm"
             >
               ← 목록으로 돌아가기
             </Link>
 
-            <span className="inline-flex items-center text-[15px] md:text-[16px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-full">
+            <span className="inline-flex items-center text-[15px] md:text-[16px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-4 py-1.5 rounded-lg">
               {post.category}
             </span>
             {applicationStatus && (
-              <span className={`inline-flex items-center border px-4 py-1.5 rounded-full text-[15px] md:text-[16px] font-extrabold ${applicationStatus.className}`}>
+              <span className={`inline-flex items-center border px-4 py-1.5 rounded-lg text-[15px] md:text-[16px] font-extrabold ${applicationStatus.className}`}>
                 {applicationStatus.label}
               </span>
             )}
           </div>
 
           <div className="flex flex-wrap items-center gap-2 text-[15px] text-gray-500 mb-6">
-            <span className="inline-flex items-center gap-1 bg-gray-100 text-gray-600 font-semibold px-3 py-1 rounded-full">
+            <span className="inline-flex items-center gap-1 bg-gray-100 text-gray-600 font-semibold px-3 py-1 rounded-lg">
               📅 {post.date}
             </span>
             {(post.tags || []).map((tag) => (
-              <span key={tag} className="inline-flex items-center bg-slate-100 text-slate-600 font-medium px-3 py-1 rounded-full text-[12px]">
+              <span key={tag} className="inline-flex items-center bg-slate-100 text-slate-600 font-medium px-3 py-1 rounded-lg text-[12px]">
                 #{tag}
               </span>
             ))}
@@ -447,7 +447,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
                 href={`/blog/${item.slug}`}
                 className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm hover:-translate-y-1 hover:border-[#C9A857] hover:shadow-md transition-all"
               >
-                <div className="inline-flex items-center rounded-full bg-slate-100 px-2.5 py-1 text-[12px] font-bold text-[#0F1A2B] mb-3">
+                <div className="inline-flex items-center rounded-lg bg-slate-100 px-2.5 py-1 text-[12px] font-bold text-[#0F1A2B] mb-3">
                   {item.category}
                 </div>
                 <h3 className="text-[17px] font-extrabold text-[#0F1A2B] leading-snug break-keep line-clamp-2">

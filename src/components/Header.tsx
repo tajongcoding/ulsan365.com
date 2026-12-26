@@ -122,7 +122,7 @@ function HeaderInner() {
           {menuItems.map((item, idx) => (
             <div key={idx} className="flex flex-col">
               <div className={`py-4 text-[20px] font-bold border-b border-slate-800/50 flex justify-between items-center group active:text-[#C9A857] ${item.highlight ? 'text-[#C9A857]' : 'text-white'}`}>
-                <Link href={item.path} onClick={() => setIsMobileMenuOpen(false)} className={`flex items-center gap-2 ${item.highlight ? 'px-3 py-1 rounded-full bg-[#C9A857]/10' : ''}`}>
+                <Link href={item.path} onClick={() => setIsMobileMenuOpen(false)} className={`flex items-center gap-2 ${item.highlight ? 'px-3 py-1 rounded-lg bg-[#C9A857]/10' : ''}`}>
                   {item.name}
                 </Link>
                 {item.highlight && <span className="text-[12px] text-[#C9A857]">빠른 확인</span>}

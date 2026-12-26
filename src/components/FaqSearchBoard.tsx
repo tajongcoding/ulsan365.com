@@ -79,7 +79,7 @@ export default function FaqSearchBoard({ items }: { items: readonly FaqItem[] })
                   <button
                     type="button"
                     onClick={() => setQuery('')}
-                    className="rounded-full border border-slate-300 px-2.5 py-1 text-[12px] font-bold text-slate-500 hover:border-[#C9A857] hover:text-[#C9A857]"
+                    className="rounded-lg border border-slate-300 px-2.5 py-1 text-[12px] font-bold text-slate-500 hover:border-[#C9A857] hover:text-[#C9A857]"
                   >
                     초기화
                   </button>
@@ -102,7 +102,7 @@ export default function FaqSearchBoard({ items }: { items: readonly FaqItem[] })
                     key={category}
                     type="button"
                     onClick={() => setSelectedCategory(category)}
-                    className={`rounded-full px-4 py-2 text-[14px] font-bold transition-all border ${
+                    className={`rounded-lg px-4 py-2 text-[14px] font-bold transition-all border ${
                       isActive
                         ? 'bg-[#0F1A2B] text-white border-[#0F1A2B]'
                         : 'bg-white text-[#0F1A2B] border-slate-300 hover:border-[#C9A857] hover:text-[#C9A857]'
@@ -135,7 +135,7 @@ export default function FaqSearchBoard({ items }: { items: readonly FaqItem[] })
                     >
                       <div className="mb-2 flex items-center justify-between gap-2">
                         <img src={meta.logo} alt={`${district} 로고`} className="h-8 w-14 object-contain object-left" />
-                        <span className={`rounded-full px-2 py-0.5 text-[11px] font-black ${isActive ? 'bg-[#0F1A2B] text-white' : 'bg-slate-100 text-slate-600'}`}>
+                        <span className={`rounded-lg px-2 py-0.5 text-[11px] font-black ${isActive ? 'bg-[#0F1A2B] text-white' : 'bg-slate-100 text-slate-600'}`}>
                           {count}건
                         </span>
                       </div>
@@ -155,7 +155,7 @@ export default function FaqSearchBoard({ items }: { items: readonly FaqItem[] })
                 key={keyword}
                 type="button"
                 onClick={() => setQuery(keyword)}
-                className="rounded-full bg-[#FFF7E1] px-3 py-1.5 font-bold text-[#8A6A1F] hover:brightness-95"
+                className="rounded-lg bg-[#FFF7E1] px-3 py-1.5 font-bold text-[#8A6A1F] hover:brightness-95"
               >
                 #{keyword}
               </button>
@@ -188,10 +188,10 @@ export default function FaqSearchBoard({ items }: { items: readonly FaqItem[] })
                   </span>
                   <div>
                     <div className="mb-2 flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center rounded-full bg-[#0F1A2B]/5 px-2.5 py-1 text-[12px] font-bold text-[#0F1A2B]">
+                      <span className="inline-flex items-center rounded-lg bg-[#0F1A2B]/5 px-2.5 py-1 text-[12px] font-bold text-[#0F1A2B]">
                         {item.category}
                       </span>
-                      <span className="inline-flex items-center rounded-full bg-[#FFF7E1] px-2.5 py-1 text-[12px] font-bold text-[#8A6A1F]">
+                      <span className="inline-flex items-center rounded-lg bg-[#FFF7E1] px-2.5 py-1 text-[12px] font-bold text-[#8A6A1F]">
                         {item.district}
                       </span>
                     </div>
@@ -210,7 +210,7 @@ export default function FaqSearchBoard({ items }: { items: readonly FaqItem[] })
                 <div className="mt-4">
                   <Link
                     href={item.href}
-                    className="inline-flex items-center gap-1 rounded-full border border-slate-300 bg-white px-3.5 py-2 text-[14px] font-bold text-[#0F1A2B] hover:border-[#C9A857] hover:text-[#C9A857] transition-colors"
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-[14px] font-bold text-[#0F1A2B] hover:border-[#C9A857] hover:text-[#C9A857] transition-colors"
                   >
                     관련 정보 더 보기 →
                   </Link>
@@ -232,7 +232,7 @@ export default function FaqSearchBoard({ items }: { items: readonly FaqItem[] })
                 setSelectedCategory('전체');
                 setSelectedDistrict('전체');
               }}
-              className="mt-4 rounded-full border border-slate-300 bg-white px-4 py-2 text-[14px] font-bold text-[#0F1A2B] hover:border-[#C9A857] hover:text-[#C9A857]"
+              className="mt-4 rounded-lg border border-slate-300 bg-white px-4 py-2 text-[14px] font-bold text-[#0F1A2B] hover:border-[#C9A857] hover:text-[#C9A857]"
             >
               전체 FAQ 다시 보기
             </button>

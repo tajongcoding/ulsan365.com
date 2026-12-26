@@ -96,7 +96,7 @@ export default function CoupangBanner({ variant = 'default', topic = 'default' }
               />
             </div>
             <div className="text-center md:text-left">
-              <div className="mb-2 inline-flex items-center rounded-full bg-[#FFF7E1] px-2.5 py-1 text-[11px] font-black tracking-[0.16em] text-[#8A6A1F] uppercase">
+              <div className="mb-2 inline-flex items-center rounded-lg bg-[#FFF7E1] px-2.5 py-1 text-[11px] font-black tracking-[0.16em] text-[#8A6A1F] uppercase">
                 Partner Link
               </div>
               <p className="text-[20px] md:text-[24px] font-black text-[#0F1A2B] group-hover:text-[#C9A857] transition-colors m-0 break-keep leading-tight">

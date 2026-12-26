@@ -161,7 +161,7 @@ export default function QnaBoard() {
       <section className="bg-[#0F1A2B] text-white py-12 md:py-14 px-4 md:px-5 border-b-[4px] border-[#C9A857] relative overflow-hidden">
         <div className="absolute top-10 right-10 w-40 h-40 bg-[#C9A857]/10 rounded-full blur-3xl pointer-events-none"></div>
         <div className="max-w-3xl mx-auto text-center relative z-10">
-          <div className="inline-block bg-white/10 backdrop-blur-sm border border-[#C9A857]/30 rounded-full px-3 py-1 text-[13px] font-[600] text-[#C9A857] mb-4">
+          <div className="inline-block bg-white/10 backdrop-blur-sm border border-[#C9A857]/30 rounded-lg px-3 py-1 text-[13px] font-[600] text-[#C9A857] mb-4">
             ULSAN FAQ GUIDE
           </div>
           <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-4 break-keep">

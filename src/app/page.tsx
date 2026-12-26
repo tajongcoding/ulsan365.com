@@ -118,7 +118,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
         
         <div className="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
           <div className="flex min-w-0 flex-col items-start gap-4">
-            <div className="inline-block bg-[#1F2937]/50 backdrop-blur-sm border border-[#C9A857]/40 rounded-full px-4 py-1.5 text-[14px] md:text-[17px] font-[700] text-[#C9A857] tracking-wide">
+            <div className="inline-block bg-[#1F2937]/50 backdrop-blur-sm border border-[#C9A857]/40 rounded-lg px-4 py-1.5 text-[14px] md:text-[17px] font-[700] text-[#C9A857] tracking-wide">
               오늘 울산에서 꼭 알아야 할 정보
             </div>
             <h1 className="text-[32px] md:text-[46px] lg:text-[54px] font-extrabold tracking-tight text-white leading-[1.12] break-keep">
@@ -141,7 +141,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                   <Link
                     key={keyword.label}
                     href={keyword.href}
-                    className="whitespace-nowrap rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-[11px] md:text-[12px] font-bold text-white hover:border-[#C9A857] hover:text-[#C9A857] transition-colors"
+                    className="whitespace-nowrap rounded-lg border border-white/15 bg-white/10 px-3 py-1.5 text-[11px] md:text-[12px] font-bold text-white hover:border-[#C9A857] hover:text-[#C9A857] transition-colors"
                   >
                     #{keyword.label}
                   </Link>
@@ -164,12 +164,12 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                   className="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className={`absolute inset-0 bg-gradient-to-t ${item.overlayClass}`} />
-                <div className="absolute top-3 left-3 right-3 z-10 flex items-center gap-2 flex-wrap">
-                  <span className={`inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border ${item.badgeClass} backdrop-blur-md shadow-sm transition-colors group-hover:border-[#C9A857]/50`}>
+                <div className="absolute top-3 left-3 right-3 z-10 flex items-center justify-end gap-1.5 flex-wrap">
+                  <span className={`inline-flex h-[28px] items-center rounded-lg px-2 text-[12px] md:text-[13px] font-extrabold border ${item.badgeClass} backdrop-blur-md shadow-sm transition-colors group-hover:border-[#C9A857]/50`}>
                     {item.category}
                   </span>
-                  {!isStillOpen(item) ? <span className="inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border border-slate-300 bg-slate-700/90 text-white">마감</span> : null}
-                  <span className="inline-flex h-[34px] items-center px-0.5 text-[12px] md:text-[13px] font-extrabold text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.55)]">
+                  {!isStillOpen(item) ? <span className="inline-flex h-[28px] items-center rounded-lg px-2 text-[12px] md:text-[13px] font-extrabold border border-slate-300 bg-slate-700/90 text-white">마감</span> : null}
+                  <span className="inline-flex h-[28px] items-center rounded-lg bg-black/45 backdrop-blur-sm px-2 text-[11px] md:text-[12px] font-bold text-white">
                     {formatDisplayDate(item.date)}
                   </span>
                 </div>
@@ -230,7 +230,7 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                 className="group flex h-full flex-col bg-white rounded-2xl border-[2.5px] border-slate-300 p-5 shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-[#C9A857] transition-all duration-300"
               >
                 <div className="mb-3 flex items-center gap-2 flex-wrap min-h-[34px]">
-                  <div className={`inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border ${badgeStyle} transition-colors group-hover:border-[#C9A857]/50`}>
+                  <div className={`inline-flex h-[28px] items-center rounded-lg px-2 text-[12px] md:text-[13px] font-extrabold border ${badgeStyle} transition-colors group-hover:border-[#C9A857]/50`}>
                     {item.category}
                   </div>
                 </div>
@@ -323,12 +323,12 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className={`absolute inset-0 bg-gradient-to-t ${overlayClass}`} />
-                      <div className="absolute top-4 left-4 right-4 flex items-center gap-2 flex-wrap">
-                        <span className={`inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border ${badgeClass} backdrop-blur-md shadow-sm transition-colors group-hover:border-[#C9A857]/50`}>
+                      <div className="absolute top-4 left-4 right-4 flex items-center justify-end gap-1.5 flex-wrap">
+                        <span className={`inline-flex h-[28px] items-center rounded-lg px-2 text-[12px] md:text-[13px] font-extrabold border ${badgeClass} backdrop-blur-md shadow-sm transition-colors group-hover:border-[#C9A857]/50`}>
                           {post.category}
                         </span>
-                        {!isStillOpen(post) ? <span className="inline-flex h-[34px] items-center rounded-lg px-2.5 py-1 text-[14px] md:text-[16px] font-extrabold border border-slate-300 bg-slate-700/90 text-white">마감</span> : null}
-                        <span className="inline-flex h-[34px] items-center px-0.5 text-[12px] md:text-[13px] font-extrabold text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.55)]">
+                        {!isStillOpen(post) ? <span className="inline-flex h-[28px] items-center rounded-lg px-2 text-[12px] md:text-[13px] font-extrabold border border-slate-300 bg-slate-700/90 text-white">마감</span> : null}
+                        <span className="inline-flex h-[28px] items-center rounded-lg bg-black/45 backdrop-blur-sm px-2 text-[11px] md:text-[12px] font-bold text-white">
                           {formatDisplayDate(post.date)}
                         </span>
                       </div>

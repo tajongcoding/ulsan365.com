@@ -44,7 +44,7 @@ export default function GoogleAdSlot({
     <section className={`w-full ${className}`} aria-label="광고 영역">
       <div className="overflow-hidden rounded-[20px] border-[2px] border-[#0F1A2B] bg-gradient-to-br from-white to-slate-50 shadow-sm">
         <div className="flex items-center justify-between gap-2 border-b border-slate-200 px-4 py-2.5 md:px-5">
-          <span className="inline-flex items-center rounded-full bg-[#FFF7E1] px-2.5 py-1 text-[11px] font-black tracking-[0.16em] text-[#8A6A1F] uppercase">
+          <span className="inline-flex items-center rounded-lg bg-[#FFF7E1] px-2.5 py-1 text-[11px] font-black tracking-[0.16em] text-[#8A6A1F] uppercase">
             Ad
           </span>
           <span className="text-[12px] md:text-[13px] font-bold text-slate-500">{label}</span>
