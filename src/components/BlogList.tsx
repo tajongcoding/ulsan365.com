@@ -114,17 +114,17 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
 
                     <div className="relative z-10 p-4 md:p-5 flex flex-col h-full">
                       <div className="flex items-start justify-end">
-                        <span className={`text-[11px] md:text-[12px] tracking-wider font-black backdrop-blur-md px-2.5 py-1 rounded-full shadow-sm ${badgeClass}`}>
+                        <span className={`text-[11px] md:text-[12px] tracking-wider font-black backdrop-blur-md px-2.5 py-1 rounded-lg shadow-sm ${badgeClass}`}>
                           {post.category}
                         </span>
                       </div>
 
                       <div className="mt-auto">
                         <div className="mb-2 flex items-center gap-2 flex-wrap">
-                                <span className="text-[10px] font-black text-[#0F1A2B] bg-[#FFE08A] px-2.5 py-1 rounded-full shadow-sm">
+                                <span className="text-[10px] font-black text-[#0F1A2B] bg-[#FFE08A] px-2.5 py-1 rounded-lg shadow-sm">
                                   {promoText}
                                 </span>
-                          <span className="text-[11px] font-semibold text-white/90 bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-full border border-white/10">
+                          <span className="text-[11px] font-semibold text-white/90 bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-lg border border-white/10">
                             📅 {post.date}
                           </span>
                           <span className="text-[10px] font-black tracking-[0.16em] text-[#FFE08A] uppercase"></span>
@@ -157,7 +157,7 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                   </p>
                 </div>
                 <div className="ml-auto flex items-center gap-2">
-                  <span className="rounded-full bg-slate-100 px-3 py-1 text-[12px] font-black text-slate-600">
+                  <span className="rounded-lg bg-slate-100 px-3 py-1 text-[12px] font-black text-slate-600">
                     총 {listPosts.length}개
                   </span>
                   <button
@@ -194,18 +194,18 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                                 alt={post.title}
                                 className={"w-full h-full " + (preservePoster ? "object-contain bg-[#0F1A2B]" : "object-cover group-hover:scale-105") + " transition-transform duration-500"}
                               />
-                              <span className={`absolute left-2 top-2 inline-flex rounded-full px-1.5 py-0.5 text-[9px] font-black shadow-sm ${badgeClass}`}>
+                              <span className={`absolute right-2 top-2 inline-flex rounded-md px-1.5 py-0.5 text-[9px] font-black shadow-sm ${badgeClass}`}>
                                 {post.category}
                               </span>
                             </div>
 
                             <div className="flex-1 p-2.5 sm:p-3">
                               <div className="flex flex-wrap items-center gap-1 mb-1.5 text-[10px] text-slate-500">
-                                <span className="inline-flex rounded-full bg-slate-100 px-2 py-0.5 font-semibold">
+                                <span className="inline-flex rounded-md bg-slate-100 px-2 py-0.5 font-semibold">
                                   📅 {post.date}
                                 </span>
                                 {(post.tags || []).slice(0, 2).map((tag) => (
-                                  <span key={tag} className="inline-flex rounded-full bg-slate-50 px-1.5 py-0.5 text-[9px] font-medium text-slate-500">
+                                  <span key={tag} className="inline-flex rounded-md bg-slate-50 px-1.5 py-0.5 text-[9px] font-medium text-slate-500">
                                     #{tag}
                                   </span>
                                 ))}
