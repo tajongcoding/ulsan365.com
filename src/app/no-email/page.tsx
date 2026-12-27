@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 
 export default function NoEmailPage() {
   return (
-    <main className="min-h-screen bg-[#F5F7FA] py-12 px-6">
-      <div className="max-w-3xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-sm p-8 md:p-12">
+    <main className="min-h-screen bg-[#F5F7FA] py-12 px-4 md:px-5">
+      <div className="max-w-[1112px] mx-auto bg-white rounded-2xl border border-slate-200 shadow-sm p-8 md:p-12">
         <h1 className="text-[28px] md:text-[32px] font-black text-[#0F1A2B] mb-2">이메일 무단수집 거부</h1>
         <p className="text-slate-500 text-[14px] mb-8">정보통신망법 제50조의2 제1항에 따른 공지</p>
 

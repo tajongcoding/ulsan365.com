@@ -109,6 +109,7 @@ const quickLinks = [
   { label: '생활 정보', href: '/blog?category=생활', icon: '🏡', desc: '교통·약국·생활 민원 안내' },
   { label: '행사·축제', href: '/blog?category=행사', icon: '🎉', desc: '주말 일정과 지역 행사 모음' },
   { label: '명소·관광', href: '/blog?category=명소', icon: '📸', desc: '울산 나들이 코스와 명소' },
+  { label: '건강·의료', href: '/blog?category=건강', icon: '🩺', desc: '병원·약국·검진·예방접종' },
 ];
 
 const faqGuideCards = [
@@ -174,7 +175,7 @@ export default function QnaBoard() {
         </div>
       </section>
 
-      <div className="max-w-5xl mx-auto px-4 md:px-5 mt-8 flex flex-col gap-6">
+      <div className="max-w-6xl mx-auto px-4 md:px-5 mt-8 flex flex-col gap-6">
         <section className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="rounded-[22px] border-[2px] border-[#0F1A2B] bg-white p-5 shadow-sm">
             <p className="text-[12px] font-black tracking-[0.18em] text-[#C9A857] uppercase">FAQ Point</p>
@@ -184,7 +185,7 @@ export default function QnaBoard() {
           <div className="rounded-[22px] border-[2px] border-slate-200 bg-white p-5 shadow-sm">
             <p className="text-[12px] font-black tracking-[0.18em] text-[#C9A857] uppercase">Quick Menu</p>
             <p className="mt-2 text-[30px] font-black text-[#0F1A2B]">{quickLinks.length}개</p>
-            <p className="mt-2 text-[14px] text-slate-500 break-keep">복지, 경제, 생활, 행사, 관광 카테고리로 바로 이동할 수 있습니다.</p>
+            <p className="mt-2 text-[14px] text-slate-500 break-keep">복지, 경제, 생활, 행사, 관광, 건강 카테고리로 바로 이동할 수 있습니다.</p>
           </div>
           <div className="rounded-[22px] border-[2px] border-slate-200 bg-gradient-to-br from-[#0F1A2B] to-[#1E293B] p-5 shadow-sm text-white">
             <p className="text-[12px] font-black tracking-[0.18em] text-[#C9A857] uppercase">Need Help</p>

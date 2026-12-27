@@ -6,7 +6,8 @@ import { useState, useEffect, Suspense } from 'react';
 import { siteConfig } from '@/lib/site';
 
 function HeaderInner() {
-  const pathname = usePathname();
+  // 주소 끝의 / 때문에 현재 메뉴 표시가 빠지지 않게 정리한다.
+  const pathname = (usePathname() || '/').replace(/\/+$/, '') || '/';
   const searchParams = useSearchParams();
   const currentCategory = searchParams.get('category') || '';
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

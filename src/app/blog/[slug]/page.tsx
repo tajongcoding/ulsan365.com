@@ -331,7 +331,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
   const contentWidthClass = 'mx-auto w-full';
 
   return (
-    <main className="max-w-[1560px] mx-auto px-4 sm:px-6 md:px-8 py-7 md:py-9">
+    <main className="max-w-6xl mx-auto px-4 md:px-5 py-7 md:py-9">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       

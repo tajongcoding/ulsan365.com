@@ -33,7 +33,7 @@ ABOUT ULSAN 365
       </section>
 
       {/* Content Section */}
-      <section className="max-w-5xl mx-auto px-4 md:px-5 mt-10 flex flex-col gap-8">
+      <section className="max-w-6xl mx-auto px-4 md:px-5 mt-10 flex flex-col gap-8">
         <div className="bg-white rounded-3xl p-6 md:p-8 shadow-sm border-[2px] border-[#0F1A2B]">
           <h2 className="text-[28px] font-bold text-[#0F1A2B] mb-6 flex items-center gap-3">
             <span className="w-8 h-1 bg-[#C9A857] rounded-full"></span>

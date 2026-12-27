@@ -111,12 +111,12 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
       <HomeNoticePopup enabled={false} triggerDelayMs={2400} />
       
       {/* 1. 메인 비주얼 (Hero Section) - 좌측 정렬, 감청색 배경, 세로폭 축소 */}
-      <section className="relative overflow-hidden bg-[#0F1A2B] text-white py-9 md:py-12 flex flex-col justify-center px-6 border-b-[4px] border-[#C9A857]">
+      <section className="relative overflow-hidden bg-[#0F1A2B] text-white py-9 md:py-12 flex flex-col justify-center border-b-[4px] border-[#C9A857]">
         {/* Subtle decorative background accents */}
         <div className="absolute top-1/4 -right-20 w-96 h-96 bg-[#C9A857]/10 rounded-full blur-[100px] pointer-events-none"></div>
         <div className="absolute bottom-10 -left-10 w-64 h-64 bg-blue-500/10 rounded-full blur-[80px] pointer-events-none"></div>
         
-        <div className="relative z-10 max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
+        <div className="relative z-10 max-w-6xl mx-auto w-full px-4 md:px-5 grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 items-center">
           <div className="flex min-w-0 flex-col items-start gap-4">
             <div className="inline-block bg-[#1F2937]/50 backdrop-blur-sm border border-[#C9A857]/40 rounded-lg px-4 py-1.5 text-[14px] md:text-[17px] font-[700] text-[#C9A857] tracking-wide">
               오늘 울산에서 꼭 알아야 할 정보
@@ -185,11 +185,11 @@ export default function Home() { const allPosts = getAllPosts(); const homePosts
       </section>
 
       {/* Main Content Area */}
-      <div className="max-w-6xl mx-auto px-6 py-10 md:py-12 flex flex-col gap-12 md:gap-16 relative z-20">
+      <div className="max-w-6xl mx-auto px-4 md:px-5 py-10 md:py-12 flex flex-col gap-12 md:gap-16 relative z-20">
         
         {/* 2. 바로가기 카드 (Shortcut Cards) - 컴팩트한 사이즈로 조정 */}
         <section>
-          <div className="grid grid-cols-3 md:grid-cols-6 gap-3 md:gap-4">
+          <div className="grid grid-cols-3 md:grid-cols-6 lg:grid-cols-[repeat(6,140px)] lg:justify-between gap-3 md:gap-4">
             {shortcutCards.map((card, idx) => (
               <div key={idx} className="flex justify-center">
                 <Link
