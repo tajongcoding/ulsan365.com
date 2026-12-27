@@ -1,7 +1,6 @@
 ---
 title: "울산 치매 검사 무료로 받는 곳, 5개 구·군 치매안심센터 전화번호"
-date: "2026-12-29"
-scheduledPublishDate: "2026-12-29"
+date: "2026-12-18"
 summary: "울산 5개 구·군 치매안심센터에서 치매 선별검사를 무료로 받을 수 있습니다. 센터 위치와 전화번호, 검사 순서, 정밀검사 비용 지원을 정리했습니다."
 category: 건강·의료정보
 bodyImagesPending: true
@@ -10,7 +9,7 @@ tags:
   - 건강
   - 치매검사
 images:
-  - /images/info/2026-12-27/2026-12-29-health-01-ulsan-dementia-free-screening-00.webp
+  - /images/info/2026-12-27/2026-12-18-health-01-ulsan-dementia-free-screening-00.webp
 ---
 
 # 울산 치매 검사 무료로 받는 곳, 5개 구·군 치매안심센터 전화번호

@@ -1,7 +1,6 @@
 ---
 title: "새해 금연, 울산 보건소 금연클리닉에서 6개월 무료로 도와줍니다"
-date: "2026-12-28"
-scheduledPublishDate: "2026-12-28"
+date: "2026-12-20"
 summary: "울산 5개 구·군 보건소 금연클리닉은 6개월 동안 상담과 니코틴 패치·껌을 무료로 줍니다. 전화번호, 이용 순서, 못 가는 사람을 위한 전화 상담을 정리했습니다."
 category: 건강·의료정보
 bodyImagesPending: true
@@ -10,7 +9,7 @@ tags:
   - 건강
   - 금연클리닉
 images:
-  - /images/info/2026-12-27/2026-12-28-health-01-ulsan-quit-smoking-clinic-00.webp
+  - /images/info/2026-12-27/2026-12-20-health-01-ulsan-quit-smoking-clinic-00.webp
 ---
 
 # 새해 금연, 울산 보건소 금연클리닉에서 6개월 무료로 도와줍니다
