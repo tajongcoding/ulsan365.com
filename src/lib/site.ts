@@ -15,5 +15,6 @@ export function absoluteUrl(path = '/') {
 
 export function buildPostSeoTitle(title: string, category?: string) {
   const normalizedTitle = title.includes('울산') ? title : `울산 ${title}`;
-  return category ? `${normalizedTitle} | ${category} 정보 | ${siteConfig.name}` : `${normalizedTitle} | ${siteConfig.name}`;
+  const categoryLabel = category === '건강' ? '건강·의료정보' : `${category} 정보`;
+  return category ? `${normalizedTitle} | ${categoryLabel} | ${siteConfig.name}` : `${normalizedTitle} | ${siteConfig.name}`;
 }

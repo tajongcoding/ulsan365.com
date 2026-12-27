@@ -6,11 +6,11 @@
   "category": "건강·의료정보",
   "tags": [
     "울산",
-    "생활",
+    "건강",
     "야간약국"
   ],
   "images": [
-    "/images/info/2026-12-27/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-00.webp",
+    "/images/info/2026-12-27/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-00b.webp",
     "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-01.webp",
     "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-02.webp",
     "/images/info/2026-12-05/2026-08-25-life-10-ulsan-night-pharmacy-fast-guide-03.webp",

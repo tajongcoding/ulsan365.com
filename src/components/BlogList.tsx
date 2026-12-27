@@ -86,7 +86,7 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
           <section className="mb-10">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {featuredPosts.map((post) => { 
-                const { heroImage, fallbackImage, badgeClass, overlayClass } = post;
+                const { heroImage, fallbackImage, badgeClass } = post;
                 const preservePoster = post.slug === '2026-09-history-exam-80-cancelled-seats' || post.slug === '2026-09-lotte-youth-entrepreneur-award';
                 const promoText =
                   post.category === '복지' ? '놓치면 손해' :
@@ -100,20 +100,19 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                   <Link
                     key={post.slug}
                     href={`/blog/${post.slug}`}
-                    className="group bg-white rounded-2xl border-[2px] border-[#0F1A2B] overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-[#C9A857] transition-all duration-300 flex flex-col aspect-video relative"
+                    className="group bg-white rounded-2xl border-[2px] border-[#0F1A2B] overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 hover:border-[#C9A857] transition-all duration-300 flex flex-col relative"
                   >
-                    <div className="absolute inset-0 z-0">
+                    <div className="relative z-0 aspect-video overflow-hidden">
                       <SafeImage
                         src={heroImage}
                         fallbackSrc={fallbackImage}
                         alt={post.title}
-                        className={"w-full h-full " + (preservePoster ? "object-contain bg-[#0F1A2B]" : "object-cover group-hover:scale-105") + " transition-transform duration-500 opacity-95"}
+                        className={"w-full h-full " + (preservePoster ? "object-contain bg-[#0F1A2B]" : "object-cover group-hover:scale-105") + " transition-transform duration-500"}
                       />
-                      <div className={`absolute inset-0 bg-gradient-to-t ${overlayClass} pointer-events-none`}></div>
                     </div>
 
-                    <div className="relative z-10 p-4 md:p-5 flex flex-col h-full">
-                      <div className="flex items-start justify-end">
+                    <div className="p-4 md:p-5 flex flex-col">
+                      <div className="absolute right-3 top-3 z-10 flex items-start justify-end">
                         <span className={`text-[11px] md:text-[12px] tracking-wider font-black backdrop-blur-md px-2.5 py-1 rounded-lg shadow-sm ${badgeClass}`}>
                           {post.category}
                         </span>
@@ -124,12 +123,12 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
                                 <span className="text-[10px] font-black text-[#0F1A2B] bg-[#FFE08A] px-2.5 py-1 rounded-lg shadow-sm">
                                   {promoText}
                                 </span>
-                          <span className="text-[11px] font-semibold text-white/90 bg-black/40 backdrop-blur-sm px-2.5 py-1 rounded-lg border border-white/10">
+                          <span className="text-[11px] font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-lg border border-slate-200">
                             📅 {post.date}
                           </span>
                           <span className="text-[10px] font-black tracking-[0.16em] text-[#FFE08A] uppercase"></span>
                         </div>
-                        <h3 className="text-[16px] md:text-[18px] font-extrabold text-white leading-snug line-clamp-2 group-hover:text-[#C9A857] transition-colors break-keep">
+                        <h3 className="text-[16px] md:text-[18px] font-extrabold text-[#0F1A2B] leading-snug line-clamp-2 group-hover:text-[#C9A857] transition-colors break-keep">
                           {post.title}
                         </h3>
                       </div>
