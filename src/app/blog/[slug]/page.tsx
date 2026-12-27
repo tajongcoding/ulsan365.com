@@ -278,10 +278,20 @@ function buildContentSections(
   return sections.length ? sections : [{ body: content.trim(), key: 'content-section-0' }];
 }
 
+// 화면 맨 위에 제목을 따로 보여 주므로, 본문 첫 줄에 있는 같은 제목은 뺌
+function stripLeadingTitle(content: string) {
+  return content.replace(/^\s*# [^\n]*\n+/, '');
+}
+
+// 굵은 글씨 뒤에 한글 조사가 바로 붙으면(예: **(목)**까지) 별표가 그대로 보여서 미리 태그로 바꿈
+function normalizeBold(content: string) {
+  return content.replace(/(?<!\*)\*\*(?![\s*])([^*\n]+?)(?<!\s)\*\*(?!\*)/g, '<strong>$1</strong>');
+}
+
 function MarkdownContent({ content }: { content: string }) {
   return (
     <ReactMarkdown remarkPlugins={[[remarkGfm, { singleTilde: false }]]} rehypePlugins={[rehypeRaw]}>
-      {content}
+      {normalizeBold(content)}
     </ReactMarkdown>
   );
 }
@@ -304,7 +314,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
     ? []
     : visuals.galleryImages.filter((image) => image !== visuals.heroImage);
   const contentSections = buildContentSections(
-    post.content,
+    stripLeadingTitle(post.content),
     bodyGalleryImages,
     post.title,
     visuals.heroImage,
@@ -351,6 +361,10 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
       
       {/* 본문 읽기 영역 - 좌우 균형을 맞추기 위해 전체 폭을 조금 넓혀 통일 */}
       <div className={contentWidthClass}>
+        <h1 className="mb-5 text-[25px] md:text-[34px] font-black leading-snug text-[#0F1A2B] break-keep [overflow-wrap:anywhere] md:mb-6">
+          {post.title}
+        </h1>
+
         <section className="mb-8 overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-sm">
           <img
             src={visuals.heroImage}
