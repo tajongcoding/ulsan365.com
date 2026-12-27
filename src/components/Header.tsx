@@ -35,7 +35,7 @@ function HeaderInner() {
 
   return (
     <header className={`bg-[#0F1A2B] text-white h-[76px] md:h-[84px] sticky top-0 z-50 flex items-center transition-all duration-300 ${scrolled ? 'shadow-[0_4px_15px_rgba(0,0,0,0.3)] border-b border-slate-700' : 'border-b border-slate-800/50'}`}>
-      <div className="max-w-6xl mx-auto w-full px-4 md:px-5 flex justify-between items-center h-full gap-4 md:gap-6 lg:gap-8">
+      <div className="max-w-6xl mx-auto w-full px-4 md:px-5 flex justify-between items-center h-full gap-4 md:gap-6 lg:gap-5">
         {/* Logo - 포털 스타일 로고 디자인 */}
         <Link href="/" className="flex items-center group flex-shrink-0 gap-3">
           {/* 로고 이미지 (크기 확대 및 반짝이는 움직임 효과 추가) */}
@@ -57,7 +57,7 @@ function HeaderInner() {
           </div>
         </Link>
         
-        <nav className="hidden lg:flex flex-1 items-center justify-center gap-[12px] xl:gap-[16px]">
+        <nav className="hidden lg:flex flex-1 min-w-0 items-center justify-between gap-[6px] xl:gap-[10px] lg:pl-1 xl:pl-3">
           {menuItems.map((item, idx) => {
             const itemCategory = item.path.includes('category=') ? decodeURIComponent(item.path.split('category=')[1]) : '';
             const isActive = item.path === '/qna' || item.path === '/inquiry'
@@ -70,7 +70,7 @@ function HeaderInner() {
               <div key={idx} className="relative group/menu h-full flex items-center">
                 <Link
                   href={item.path}
-                  className={`relative text-[16px] md:text-[19px] font-[900] transition-colors duration-200 group/item whitespace-nowrap flex items-center gap-1.5 py-6 ${
+                  className={`relative text-[15px] xl:text-[17px] font-[900] transition-colors duration-200 group/item whitespace-nowrap flex items-center gap-1.5 py-6 ${
                     isActive
                       ? 'text-[#FFE08A] drop-shadow-[0_0_8px_rgba(255,224,138,0.5)]'
                       : 'text-white hover:text-[#FFE08A]'
@@ -90,7 +90,7 @@ function HeaderInner() {
             rel="noopener noreferrer"
             title="사이트 내 정보 찾기"
             aria-label="사이트 내 정보 찾기"
-            className="ml-1 relative inline-flex h-11 w-11 md:h-12 md:w-12 items-center justify-center rounded-full bg-[radial-gradient(circle_at_30%_30%,rgba(255,224,138,0.22),rgba(21,32,51,0.96)_58%)] text-[#FFE08A] shadow-[0_0_18px_rgba(201,168,87,0.28),0_8px_20px_rgba(0,0,0,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[radial-gradient(circle_at_30%_30%,rgba(255,240,180,0.34),rgba(26,41,66,1)_58%)] hover:text-[#FFF4BF] hover:shadow-[0_0_26px_rgba(255,224,138,0.45),0_12px_28px_rgba(0,0,0,0.24)]"
+            className="relative inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-[radial-gradient(circle_at_30%_30%,rgba(255,224,138,0.22),rgba(21,32,51,0.96)_58%)] text-[#FFE08A] shadow-[0_0_18px_rgba(201,168,87,0.28),0_8px_20px_rgba(0,0,0,0.2)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[radial-gradient(circle_at_30%_30%,rgba(255,240,180,0.34),rgba(26,41,66,1)_58%)] hover:text-[#FFF4BF] hover:shadow-[0_0_26px_rgba(255,224,138,0.45),0_12px_28px_rgba(0,0,0,0.24)]"
           >
             <svg className="w-5.5 h-5.5 md:w-6.5 md:h-6.5 animate-[pulse_1.4s_ease-in-out_infinite] drop-shadow-[0_0_8px_rgba(255,224,138,0.5)]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3.2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
