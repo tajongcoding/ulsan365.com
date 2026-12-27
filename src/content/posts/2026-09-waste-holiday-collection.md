@@ -35,21 +35,3 @@ images:
 
 ## 5. 문의 및 공식 확인
 공식 출처: https://ulsan.go.kr/u/rep/bbs/view.do?bbsId=BBS_0000000000000027&dataId=183984&mId=001004003001000000
-
-
-## WORK 검수 게이트
-- 공식 원문: https://www.ulsan.go.kr/u/rep/bbs/view.ulsan?bbsId=BBS_0000000000000027&dataId=183984&mId=001004003001000000
-- 공식 원문 확인 / 구군별 수거표 미확인: 상세 배출일 없는 안내형 초안, WORK 보완 필요
-- 저장소와 PC 복구폴더 기존 글 중복 확인, 세부 일정/접수 상태 재검증
-- 이미지 실물 **7/7 동봉**, 단 대표 이미지의 글자·본문 5~6컷 장면 적합성 및 기존 승인 이미지와 동일 여부 미확인. 최종 게시·푸시·배포 금지
-
-## 동봉 이미지 파일 매핑 (임시)
-- 대표_01: `images//images/info/2026-09-24/2026-09-waste-holiday-collection-00.webp`
-- 본문_01: `images//images/info/2026-09-24/2026-09-waste-holiday-collection-01.webp`
-- 본문_02: `images//images/info/2026-09-24/2026-09-waste-holiday-collection-02.webp`
-- 본문_03: `images//images/info/2026-09-24/2026-09-waste-holiday-collection-03.webp`
-- 본문_04: `images//images/info/2026-09-24/2026-09-waste-holiday-collection-04.webp`
-- 본문_05: `images//images/info/2026-09-24/2026-09-waste-holiday-collection-05.webp`
-- 본문_06: `images//images/info/2026-09-24/2026-09-waste-holiday-collection-06.webp`
-
-**주의:** 원본 제작 시 확정된 이미지 7컷과 동일한지 확인하지 못했습니다. 일반 거리 사진을 포함하므로 이 패키지는 최종 PASS가 아닙니다.
