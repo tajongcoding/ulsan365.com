@@ -1,4 +1,5 @@
 ---
+bodyImagesPending: true
 title: "울산 그냥드림 먹거리 기본보장 코너, 이용 전 알아둘 점"
 date: "2026-09-26"
 summary: "울산 그냥드림 먹거리 기본보장 코너, 이용 전 알아둘 점 3초 핵심 요약 울산시 복지 새소식은 경제적 어려움으로 식료품 구입이 힘든 시민이 사전 신청 없이 먹거리·생필품 지원을 받을 수 있는 그냥드림 운영을 안내한다. 1. 어떤 정보인가요? 울산시 복지 새소식은 경제적 어려움으로 식료품 구입이 힘든 시민이 사전 신청 없이"
@@ -8,26 +9,38 @@ tags:
   - "울산"
   - "2026"
 images:
+  - "/images/info/2026-09-26/2026-09-just-dream-food-support-02.webp"
   - "/images/info/2026-09-26/2026-09-just-dream-food-support-00.webp"
   - "/images/info/2026-09-26/2026-09-just-dream-food-support-01.webp"
-  - "/images/info/2026-09-26/2026-09-just-dream-food-support-02.webp"
-  - "/images/info/2026-09-26/2026-09-just-dream-food-support-03.webp"
+  - "/images/info/2026-09-26/2026-09-just-dream-food-support-07.webp"
   - "/images/info/2026-09-26/2026-09-just-dream-food-support-04.webp"
+  - "/images/info/2026-09-26/2026-09-just-dream-food-support-03.webp"
   - "/images/info/2026-09-26/2026-09-just-dream-food-support-05.webp"
-  - "/images/info/2026-09-26/2026-09-just-dream-food-support-06.webp"
 ---
 # 울산 그냥드림 먹거리 기본보장 코너, 이용 전 알아둘 점
 
 ## 3초 핵심 요약
+
+![그냥드림 코너에서 먹거리를 고르는 시민](/images/info/2026-09-26/2026-09-just-dream-food-support-00.webp)
+
 울산시 복지 새소식은 경제적 어려움으로 식료품 구입이 힘든 시민이 사전 신청 없이 먹거리·생필품 지원을 받을 수 있는 그냥드림 운영을 안내한다.
 
 ## 1. 어떤 정보인가요?
+
+![먹거리 기본보장 코너 모습](/images/info/2026-09-26/2026-09-just-dream-food-support-01.webp)
+
 울산시 복지 새소식은 경제적 어려움으로 식료품 구입이 힘든 시민이 사전 신청 없이 먹거리·생필품 지원을 받을 수 있는 그냥드림 운영을 안내한다.
 
 ## 2. 대상과 혜택·일정
+
+![먹거리를 상자에 담아 주는 모습](/images/info/2026-09-26/2026-09-just-dream-food-support-07.webp)
+
 울산시 복지 새소식은 경제적 어려움으로 식료품 구입이 힘든 시민이 사전 신청 없이 먹거리·생필품 지원을 받을 수 있는 그냥드림 운영을 안내한다.
 
 ## 3. 신청 또는 이용 방법
+
+![이용 방법을 안내받는 모습](/images/info/2026-09-26/2026-09-just-dream-food-support-04.webp)
+
 방문 전 공식 안내 첨부문서에서 운영 장소·시간·제공 범위를 확인한다.
 
 ## 4. 꼭 확인할 점

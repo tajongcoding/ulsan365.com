@@ -938,6 +938,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   '2026-02-26-life-05-civil-machine-guide': 'https://images.unsplash.com/photo-1573164574511-73c773193279?auto=format&fit=crop&q=80&w=1400',
   '2026-02-25-life-04-move-in-report-guide': 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=1400',
   '2026-02-24-life-03-waste-disposal-guide': 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=1400',
+  '2026-09-23-economy-ulsan-chuseok-shopping-benefits': '/images/info/2026-09-23/2026-09-23-chuseok-shopping-01_hero.webp',
   '2026-02-23-life-02-night-clinic-guide': '/images/info/2026-12-27/2026-02-23-life-02-night-clinic-guide-00b.webp',
   '2026-02-22-life-01-bus-transfer-guide': 'https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&q=80&w=1400',
 };
@@ -1004,58 +1005,10 @@ export function getPostVisuals(post: PostMeta) {
   };
 }
 
+// 목록 카드 그림은 언제나 글의 대표 그림과 같게 한다.
 export function getPostVisualsForList(posts: PostMeta[]) {
-  const usedImages = new Set<string>();
-
-  return posts.map((post, index) => {
-    const visuals = getPostVisuals(post);
-    const category = post.category || '기타';
-    const theme = categoryThemes[category] || categoryThemes['기타'];
-    const listPool = listImagePools[category] || listImagePools['명소'] || [];
-    const preferredListImage = visuals.listImage || visuals.heroImage;
-    const categoryCandidates = uniqueImages([
-      preferredListImage,
-      visuals.heroImage,
-      ...visuals.galleryImages,
-      ...listPool,
-      ...theme.images,
-      visuals.fallbackImage,
-    ]);
-    const fallbackCandidates = uniqueImages([
-      ...sharedListImagePool,
-      ...visuals.galleryImages,
-      preferredListImage,
-      visuals.heroImage,
-    ]);
-    const candidates = uniqueImages([
-      ...categoryCandidates,
-      ...fallbackCandidates,
-    ]);
-
-    const primaryOffset = categoryCandidates.length ? index % categoryCandidates.length : 0;
-    const orderedPrimaryCandidates = [
-      ...categoryCandidates.slice(primaryOffset),
-      ...categoryCandidates.slice(0, primaryOffset),
-    ];
-    const fallbackOffset = fallbackCandidates.length ? index % fallbackCandidates.length : 0;
-    const orderedFallbackCandidates = [
-      ...fallbackCandidates.slice(fallbackOffset),
-      ...fallbackCandidates.slice(0, fallbackOffset),
-    ];
-    const heroImage = (!usedImages.has(preferredListImage) ? preferredListImage : undefined)
-      || (!usedImages.has(visuals.heroImage) ? visuals.heroImage : undefined)
-      || orderedPrimaryCandidates.find((image) => !usedImages.has(image))
-      || orderedFallbackCandidates.find((image) => !usedImages.has(image))
-      || visuals.heroImage;
-
-    usedImages.add(heroImage);
-
-    return {
-      ...post,
-      ...visuals,
-      heroImage,
-      coverImage: heroImage,
-      galleryImages: uniqueImages([heroImage, ...visuals.galleryImages, ...candidates]).slice(0, 7),
-    };
-  });
+  return posts.map((post) => ({
+    ...post,
+    ...getPostVisuals(post),
+  }));
 }

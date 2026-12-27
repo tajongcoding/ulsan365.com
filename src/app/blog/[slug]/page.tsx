@@ -63,6 +63,8 @@ type ContentImage = {
 type ContentSection = {
   body: string;
   image?: ContentImage;
+  imageFromQueue?: boolean;
+  extraImages?: ContentImage[];
   key: string;
 };
 
@@ -182,9 +184,12 @@ function buildContentSections(
   };
 
   const startCurrent = (block: string) => {
+    const queuedImage = pendingImages.shift();
+
     current = {
       body: block,
-      image: pendingImages.shift(),
+      image: queuedImage,
+      imageFromQueue: Boolean(queuedImage),
       key: `content-section-${sections.length}`,
     };
   };
@@ -210,6 +215,15 @@ function buildContentSections(
 
         if (current && !current.image) {
           current.image = parsedImage;
+        } else if (current && shouldStartSection(current.body)) {
+          // 소제목 안에 넣은 그림은 다음 소제목으로 밀지 않고 그 소제목에 둔다.
+          if (current.imageFromQueue && current.image) {
+            pendingImages.unshift(current.image);
+            current.image = parsedImage;
+            current.imageFromQueue = false;
+          } else {
+            current.extraImages = [...(current.extraImages || []), parsedImage];
+          }
         } else {
           pendingImages.push(parsedImage);
         }
@@ -406,19 +420,42 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
               }`}
             >
               {section.image && (
-                <figure className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl border-2 border-slate-200 bg-slate-50 md:mb-0">
-                  <img
-                    src={section.image.src}
-                    alt={section.image.alt}
-                    className="h-full w-full object-contain"
-                    loading="lazy"
-                  />
+                <figure className="mb-4 flex w-full flex-col items-center gap-3 md:mb-0 md:gap-4">
+                  {[section.image, ...(section.extraImages?.length === 1 ? section.extraImages : [])].map((image) => (
+                    <img
+                      key={image.src}
+                      src={image.src}
+                      alt={image.alt}
+                      width={1280}
+                      height={720}
+                      className="h-auto max-h-[600px] w-auto max-w-full rounded-xl border border-slate-200"
+                      loading="lazy"
+                    />
+                  ))}
                 </figure>
               )}
 
-              <div className="min-w-0 prose prose-base md:prose-lg prose-h1:text-2xl md:prose-h1:text-[26px] prose-h2:text-xl md:prose-h2:text-[22px] prose-h3:text-lg prose-headings:leading-snug prose-p:text-[17px] md:prose-p:text-[18px] prose-li:text-[17px] md:prose-li:text-[18px] prose-td:text-[15px] md:prose-td:text-[16px] prose-th:text-[15px] md:prose-th:text-[16px] prose-blue prose-slate max-w-none prose-p:my-4 prose-p:leading-relaxed prose-headings:font-black prose-headings:text-[#0F1A2B] prose-headings:mt-0 prose-headings:mb-4 prose-a:text-[#C9A857] prose-blockquote:not-italic prose-blockquote:border-[3px] prose-blockquote:!border-l-[3px] prose-blockquote:border-[#0F1A2B] prose-blockquote:bg-slate-50 prose-blockquote:shadow-sm prose-blockquote:rounded-[20px] prose-blockquote:py-5 prose-blockquote:px-6 prose-blockquote:text-[#1F2937] prose-blockquote:mt-5 prose-ul:list-none prose-ul:pl-0 prose-img:rounded-xl prose-img:w-full prose-img:h-auto break-keep">
+              <div className="min-w-0 prose prose-base md:prose-lg prose-h1:text-2xl md:prose-h1:text-[26px] prose-h2:text-xl md:prose-h2:text-[22px] prose-h3:text-lg prose-headings:leading-snug prose-p:text-[17px] md:prose-p:text-[18px] prose-li:text-[17px] md:prose-li:text-[18px] prose-td:text-[15px] md:prose-td:text-[16px] prose-th:text-[15px] md:prose-th:text-[16px] prose-blue prose-slate max-w-none prose-p:my-4 prose-p:leading-relaxed prose-headings:font-black prose-headings:text-[#0F1A2B] prose-headings:mt-0 prose-headings:mb-4 prose-a:text-[#C9A857] prose-blockquote:not-italic prose-blockquote:border-[3px] prose-blockquote:!border-l-[3px] prose-blockquote:border-[#0F1A2B] prose-blockquote:bg-slate-50 prose-blockquote:shadow-sm prose-blockquote:rounded-[20px] prose-blockquote:py-5 prose-blockquote:px-6 prose-blockquote:text-[#1F2937] prose-blockquote:mt-5 prose-ul:list-none prose-ul:pl-0 prose-img:rounded-xl prose-img:w-full prose-img:h-auto break-keep [overflow-wrap:anywhere]">
                 <MarkdownContent content={section.body} />
               </div>
+
+              {section.extraImages && section.extraImages.length > 1 && (
+                <div className={`mt-4 grid gap-3 md:col-span-2 md:mt-5 md:gap-4 ${
+                  section.extraImages.length % 3 === 0 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'
+                }`}>
+                  {section.extraImages.map((image) => (
+                    <img
+                      key={image.src}
+                      src={image.src}
+                      alt={image.alt}
+                      width={1280}
+                      height={720}
+                      className="h-auto w-full rounded-xl border border-slate-200"
+                      loading="lazy"
+                    />
+                  ))}
+                </div>
+              )}
             </section>
           ))}
         </article>
