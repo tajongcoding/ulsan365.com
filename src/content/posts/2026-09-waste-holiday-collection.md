@@ -7,14 +7,7 @@ tags:
   - "생활 정보"
   - "울산"
   - "2026"
-images:
-  - "/images/info/2026-09-24/2026-09-waste-holiday-collection-00.webp"
-  - "/images/info/2026-09-24/2026-09-waste-holiday-collection-01.webp"
-  - "/images/info/2026-09-24/2026-09-waste-holiday-collection-02.webp"
-  - "/images/info/2026-09-24/2026-09-waste-holiday-collection-03.webp"
-  - "/images/info/2026-09-24/2026-09-waste-holiday-collection-04.webp"
-  - "/images/info/2026-09-24/2026-09-waste-holiday-collection-05.webp"
-  - "/images/info/2026-09-24/2026-09-waste-holiday-collection-06.webp"
+bodyImagesPending: true
 ---
 # 추석 연휴 울산 생활폐기물 수거, 구·군별 배출일 먼저 확인
 
@@ -31,7 +24,9 @@ images:
 실제 배출 가능 날짜는 거주지 구·군의 공지와 공동주택 안내를 확인한 뒤 배출한다.
 
 ## 4. 꼭 확인할 점
-구·군별 수거일은 이 원문에서 검증되지 않아 임의로 표를 만들지 않는다. 공식 공고의 수정·마감·조기 종료 여부를 확인해야 한다.
+구·군마다 수거일이 다릅니다. 내보내기 전에 사는 곳의 구·군 누리집이나 관리사무소 안내에서 날짜를 확인하세요.
 
 ## 5. 문의 및 공식 확인
 공식 출처: https://ulsan.go.kr/u/rep/bbs/view.do?bbsId=BBS_0000000000000027&dataId=183984&mId=001004003001000000
+
+*대표 사진: 분리수거함 참고 사진 — 언스플래시*

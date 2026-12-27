@@ -369,7 +369,12 @@ const listImagePools: Record<string, string[]> = {
 const sharedListImagePool = uniqueImages(Object.values(listImagePools).flat());
 
 const LOCAL_IMAGES: Record<string, string> = {
-  '2026-09-waste-holiday-collection': '/images/info/2026-09-24/2026-09-waste-holiday-collection-00.webp',
+  '2026-09-22-event-ulsan-uon-romantic-day-season2': 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=1280',
+  '2026-09-20-event-oh-youngsu-youth-imagination-contest': 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&q=80&w=1280',
+  '2026-09-19-event-ulsan-outdoor-library-sopung': 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/KU-Dwa5.jpg/1280px-KU-Dwa5.jpg',
+  '2026-09-23-life-ulsan-autumn-equinox': 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/%EC%9D%80%EC%9B%94%EC%82%B0_%EC%A0%84%EB%A7%9D%EB%8C%80_-_%ED%95%B4%EC%A7%88%EB%85%98.jpg/1280px-%EC%9D%80%EC%9B%94%EC%82%B0_%EC%A0%84%EB%A7%9D%EB%8C%80_-_%ED%95%B4%EC%A7%88%EB%85%98.jpg',
+  '2026-09-21-life-ulsan-museum-october-painting-lecture': 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Ulsan_museum_2026.jpg/1280px-Ulsan_museum_2026.jpg',
+  '2026-09-waste-holiday-collection': 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=1280',
   '2026-09-youth-local-up': '/images/info/2026-09-25/2026-09-youth-local-up-00.webp',
   '2026-09-just-dream-food-support': '/images/info/2026-09-26/2026-09-just-dream-food-support-00.webp',
   '2026-09-youth-single-parent-support': '/images/info/2026-09-27/2026-09-youth-single-parent-support-00.webp',
