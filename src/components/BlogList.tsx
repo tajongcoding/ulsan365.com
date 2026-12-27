@@ -58,9 +58,9 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
   const displayedListGroups = showAllList
     ? Array.from({ length: Math.ceil(displayedListPosts.length / itemsPerPage) }, (_, groupIndex) => {
         const groupPosts = displayedListPosts.slice(groupIndex * itemsPerPage, (groupIndex + 1) * itemsPerPage);
-        return [groupPosts.slice(0, 5), groupPosts.slice(5, 10)];
+        return splitColumns(groupPosts);
       })
-    : [[displayedListPosts.slice(0, 5), displayedListPosts.slice(5, 10)]];
+    : [splitColumns(displayedListPosts)];
   const listTitle = showAllList ? '카테고리 전체보기' : '목록 리스트';
   const displayTitle = categoryFilter ? getCategoryLabel(categoryFilter) : '울산 생활정보 모음';
   const displaySubtitle = categoryFilter
@@ -271,6 +271,12 @@ function BlogListResults({ allPosts, categoryFilter }: { allPosts: PostMeta[]; c
   ); }
 
 // 메인 페이지 컴포넌트
+// 글이 10개보다 적으면 좌우로 반씩 나눠 한쪽만 비지 않게 한다.
+function splitColumns<T>(posts: T[]): T[][] {
+  const half = Math.ceil(posts.length / 2);
+  return [posts.slice(0, half), posts.slice(half)];
+}
+
 export default function BlogListPage({ allPosts }: { allPosts: PostMeta[] }) { return (
     <main className="max-w-6xl mx-auto px-4 md:px-5 py-10 md:py-12 flex flex-col gap-10 md:gap-12">
       <Suspense fallback={<div className="text-center py-20 text-slate-400">데이터를 불러오는 중입니다...</div>}>
